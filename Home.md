@@ -75,11 +75,15 @@ To receive an A in this course, you must complete all Level I and Level II chall
 
 #### B-Level Work
 
-To receive a B, you must complete all Level I and Level II challenges, and either one Level III challenge or a final project of your own design.
+To receive a B or better, you must complete all Level I and Level II challenges, and either one Level III challenge or a final project of your own design.
 
 #### C-Level Work
 
-To receive a C, you must complete all Level I challenges, two Level II challenges and a final project of your own design.
+To receive a C or better, you must complete all Level I challenges, two Level II challenges and a final project of your own design.
+
+#### Passing Work
+
+To pass the course, you must complete all level I challenges and a final project of your own design.
 
 #### First Quarter Grade
 
