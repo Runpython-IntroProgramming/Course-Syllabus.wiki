@@ -19,15 +19,15 @@ Later in the course you will plan and execute one or more projects.
 
 The course will use 100% online tools and resources, including:
 
-* Github for storing all your work.
-* Cloud 9 for managing and editing larger projects.
-* Runpython for running code and managing and editing smaller projects.
-* Runpython console for using Python interactively.
-* Travis CI for automatically evaluating some assignments.
+* [Github](https://github.com) for storing all your work.
+* [Cloud 9](https://c9.io/) for managing and editing larger projects.
+* [Runpython](http://runpython.com/) for running code and managing and editing smaller projects.
+* [Runpython console](http://runpython.com/brythonconsole) for using Python interactively.
+* [Travis CI](https://travis-ci.org/) for automatically evaluating some assignments.
 
-We will be using a browser-based online version of Python 3.4 called Brython, hosted onRunpython. For text-based programs that you work on, you can execute your code on a personal computer using Python 3.4, but this is not required.
+We will be using a browser-based online version of Python 3.4 called [Brython](http://brython.info/), hosted on [Runpython](http://runpython.com/). For text-based programs that you work on, you can execute your code on a personal computer using Python 3.4, but this is not required.
 
-Our lab computers will have Python 3.4, Pygame and Pycharm installed, but we have no plans to use them.
+Our lab computers will have [Python 3.4](https://www.python.org/), [Pygame](http://pygame.org/hifi.html) and [Pycharm](https://www.jetbrains.com/pycharm/) installed, but we have no plans to use them.
 
 ## Expectations
 
