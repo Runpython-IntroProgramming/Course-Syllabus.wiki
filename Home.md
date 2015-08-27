@@ -47,7 +47,8 @@ This class has an X period on Thursday. Please check in at the start of class (o
 ## Academic Honesty
 
 Github is a home for many open source software projects. The work that you create and store on Github will also be open source: it will be visible to all. Likewise, your fellow students' work will be visible to you. Good computer programmers learn from the work of others and I expect you to do the same.
-Any work that you submit for this class must be your own. If you borrowed an idea or technique from someone else, you must acknowledge it in your own code (in comments). Violations of the Hanover High School Academic Integrity Policy will be reported to the Dean of Students.
+Any work that you submit for this class must be your own. **If you borrowed an idea or technique from someone else, you must acknowledge it in your own code (in comments). Violations of the [Hanover High School Academic Integrity Policy](https://sites.google.com/a/hanovernorwichschools.org/hhs-handbook/home/section-6/academic-integrity-policy)
+ will be reported to the Dean of Students.**
 
 ## Grading Policy
 
@@ -83,4 +84,3 @@ To receive a C, you must complete all Level I challenges, two Level II challenge
 #### First Quarter Grade
 
 Your first quarter grade will be based on the first four assessments completed during the quarter. Your grade may be adjusted if you are not making adequate progress completing the programming challenges.
-
