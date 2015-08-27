@@ -2,19 +2,38 @@
 
 Please review the [course expectations](./Course-Expectations).
 
-Following is a *tentative* list of online tutorials and assignments for the course. Please 
-see the [course expectations](./Course-Expectations) for a description of how completion of
-Level I, II and III programming challenges affect your grade in this course.
+Following is a *tentative* list of online tutorials and assignments (or "challenges) for the 
+course. Please see the [course expectations](./Course-Expectations) for a description 
+of how completion of Level I, II and III programming challenges affect your grade in this course.
+
+No credit is directly awarded for completing tutorials, but you will probably find that they are 
+essential for understanding and completing the related challenges. In addition, review questions
+in the tutorials will be used as the basis for many of the tests in the course.
 
 * *Tutorial*: Introduction to the Runpython Console.
 * *Tutorial*: Introduction to Github and Runpython.
-* *Challenge*: [Hello, world](https://github.com/HHS-IntroProgramming/Hello-world) (LEVEL I)
+* *LEVEL I*: [Hello, world](https://github.com/HHS-IntroProgramming/Hello-world)
 * *Tutorial*: Variables, Input and Output using Runpython Console.
-* *Challenge*: [Hello, friend](https://github.com/HHS-IntroProgramming/Hello-friend) (LEVEL I)
+* *LEVEL I*: [Hello, friend](https://github.com/HHS-IntroProgramming/Hello-friend)
 * *Tutorial*: Simple graphics programming with ggame.
-* *Challenge*: [Draw a Picture](.) (LEVEL I)
+* *LEVEL I*: [Draw a Picture](.)
 * *Tutorial*: Lists and sequences using Runpython Console.
-* *Challenge*: [Calculate Pi](.) (LEVEL I)
-* *Challenge*: [Dynamic Graphics](.) (LEVEL I)
+* *LEVEL I*: [Calculate Pi](.)
+* *LEVEL I*: [Dynamic Graphics](.)
 * *Tutorial*: Conditionals using Runpython.
-* *Ch
+* *LEVEL I*: [Conditional Game](.)
+* *Tutorial*: Looping using Runpython.
+* *LEVEL I*: [Multiplication Table](.)
+* *LEVEL II*: [FizzBuzz](.)
+* *Tutorial*: More graphics: assets and looping.
+* *LEVEL I*: [Billiards](.)
+* *LEVEL II*: [Gravity](.)
+* *LEVEL I*: [String Jumble](.)
+* *LEVEL II*: [Character Distribution](.)
+* *LEVEL II*: [Cryptography](.)
+* *Tutorial*: Advanced graphics with classes.
+* *LEVEL III*: [Conway's Game of Life](.)
+* *LEVEL III*: [Platformer Game](.)
+* *LEVEL III*: [Space Shooter](.)
+* *FINAL PROJECT*: What would you like to do?
+
