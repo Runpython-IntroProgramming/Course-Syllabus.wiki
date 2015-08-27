@@ -2,6 +2,8 @@
 
 ## Overview
 
+Please see the [list of tutorial topics and assignments](https://github.com/HHS-IntroProgramming/Standards-and-Syllabus/wiki)
+
 Introduction to Computer Programming is a one-semester course that will introduce the basic techniques of computer programming using the Python programming language. Python is a modern, interpreted language that is relatively easy to learn, while possessing an astonishing depth and flexibility that make it suitable for sophisticated applications in business, arts, entertainment, science and engineering.
 In the first few weeks of this class you will learn the tools and basic skills needed to write simple programs in Python. Each week will develop several new skills or techniques that may be required to complete one or more challenge assignments. Some of the topics you will learn about during this period include:
 
