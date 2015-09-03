@@ -205,53 +205,45 @@ You can even do some limited "math" operations on them:
 'Mr. Dennison likes programming!'
 ```
 
+## Converting Strings and Numbers
 
-Collections
+If you try doing math with combinations of strings and numbers, hilarity ensues:
 
-One of Python's strengths is that it very good at handling lots of objects at once. One way Python lets you do this is by putting objects (like numbers or strings) into lists:
+```python
+>>> myname
+'Mr. Dennison'
+>>> a
+1
+>>> myname + 1
+Traceback (most recent call last):
+TypeError: Can't convert int to str implicitely
+```
 
->>> someevens = [2,4,6,8,10,12,14,16,18,20]
->>> somenames = ['Tom', 'Dick', 'Harry']
->>> somelastnames = ['Wilson', 'Smith', 'Jones']
-Once you have a list of things you can refer to individual items from the list, or sections of the list:
+Just as in science, you can't add numbers together if they have different ```type```
+(a Python term) or ```units``` (a science term). So we can convert the number to a
+string and try again:
 
->>> someevens[0]
-Out[27]: 2
->>> someevens[5]  # This retrieves the sixth item (because the first one is the "zeroth")
-Out[28]: 12
->>> someevens[0]  # This retrieves the zeroth (or first) item
-Out[29]: 2
->>> someevens[5]  # The sixth item (zeroth is first)
-Out[30]: 12
->>> someevens[5:7]  # Sixth up to but not including seventh
-Out[31]: [12, 14]
->>> someevens[5:]
-Out[32]: [12, 14, 16, 18, 20]
->>> someevens[:7]  # Can you figure out what this does?
-Out[33]: [2, 4, 6, 8, 10, 12, 14]
->>> someevens[7:5:-1]  # how about in reverse?
-Out[34]: [16, 14]
-Notice that these examples include some comments in the code. The # character tells Python to ignore everything that follows it on the line. This is how programmers leave comments on the code they write. Python will ignore the comments.
+```python
+>>> myname + str(a)
+'Mr. Dennison1'
+```
 
-You can change parts of a list too. Remember somelastnames?:
+The bit that says ```str(a)``` means we are *calling a function*. The name of the 
+function is ```str```, and the input to the function is the variable name ```a``` 
+(which, you may remember, actually refers to the number 1). The ```str``` function 
+takes any object as an input, and attempts to produce a text representation of it.
 
->>> somelastnames
-Out[35]: ['Wilson', 'Smith', 'Jones']
->>> somelastnames[1] = 'Ramalamadingdong'  # Change the middle of the list!
->>> somelastnames
-Out[37]: ['Wilson', 'Ramalamadingdong', 'Jones']
-You can even assign variables to other variables, but it does not make a new copy of the object. Try this:
+If you have a string with numbers inside of it, you can convert the other way:
 
->>> morelastnames = somelastnames   # morelastnames refers to the same object as somelastnames
->>> print(morelastnames)
-['Wilson', 'Ramalamadingdong', 'Jones']
->>> print(somelastnames)
-['Wilson', 'Ramalamadingdong', 'Jones']
->>> somelastnames[1] = 'Boring'
->>> print(somelastnames)
-['Wilson', 'Boring', 'Jones']
->>> print(morelastnames)
-['Wilson', 'Boring', 'Jones']   # morelastnames still is the same object as somelastnames
-I made a change to the list object somelastnames, and it changed not only somelastnames, it also changed morelastnames! This is because both variables were pointing to the same object. So variables are not exactly like a post office box model for computer memory. Different names (variables) can quite easily refer to the same object in memory. Objects in memory can have multiple names, just the way people do.
+```python
+>>> nums = "111"
+>>> nums + 3
+Traceback (most recent call last):
+TypeError: Can't convert int to str implicitely
+>>> int(nums) + 3
+114
+```
 
-You may have noticed that I'm not just typing the variable name to see what its value is, I am using a function for printing the value of these variables or expressions to the screen. When you start writing programs that produce text on the screen, you will have to use the print function too.
+In this example, the function is ```int``` and it attempts to convert an object
+into a number. It is not very smart...
+
