@@ -69,20 +69,6 @@ So it turns out that ```j``` has a special meaning, but only when it appears at 
 In Python, the ```j``` signifies the square root of ```-1```, or what math type people refer
 to as ```i```. 
 
----
-### Questions (aka: things that might appear on a test)
-
-1. You want to divide $5.00 between four people. How much does each person get?
-*Write a Python expression* to calculate this. (answer is $1.25)
-2. An elevator has a capacity of 1000 lb. If an average person weighs 180 lb, 
-how many people can safely ride the elevator. *Write an expression in Python* to
-calculate this. (answer is 5)
-3. What does the ```**``` operator do in Python? For example, ```2**3```. 
-4. What does the ```**``` operator do in Python? For example, ```8%3```.
-
----
-
-
 ## Saving Numbers
 
 Typing numbers and getting them back isn't all that interesting!
@@ -118,6 +104,25 @@ Variable names must begin with a letter (upper or lower case) and can be as long
 Again, in Python, the ```=``` character means that you are creating a name that will be 
 used to refer to an object in computer memory (like a number). The name always appears 
 on the left hand side of the ```=``` sign and the object is on the right. Always.
+
+
+---
+### Questions (aka: things that might appear on a test)
+
+1. Would ```3 = val``` be considered valid Python?
+2. Would ```val1 = val2 = 33``` be considered valid Python? (Note: you will
+need to try it out!)
+3. Does the following code make sense?
+   ```python
+   a = 5
+   b = a
+   ```
+3. What is the final value of ```b``` in the previous question?
+4. What is the final value of ```a``` in the previous question?
+
+---
+
+
 
 ## Math (yay!)
 
@@ -156,6 +161,21 @@ surprises. This is because many decimal fractions (numbers with a decimal part) 
 not be perfectly represented in binary. And since binary is the only way computers 
 can really do math (under the hood), they sometimes will show you values that are 
 very, very close to correct, but not exactly.
+
+
+---
+### Questions
+
+1. You want to divide $5.00 between four people. How much does each person get?
+*Write a Python expression* to calculate this. (answer is $1.25)
+2. An elevator has a capacity of 1000 lb. If an average person weighs 180 lb, 
+how many people can safely ride the elevator. *Write an expression in Python* to
+calculate this. (answer is 5)
+3. What does the ```**``` operator do in Python? For example, ```2**3```. 
+4. What does the ```**``` operator do in Python? For example, ```8%3```.
+
+---
+
 
 ## Strings
 
