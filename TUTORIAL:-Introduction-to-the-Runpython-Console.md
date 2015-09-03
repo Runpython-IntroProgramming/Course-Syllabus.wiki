@@ -143,19 +143,69 @@ not be perfectly represented in binary. And since binary is the only way compute
 can really do math (under the hood), they sometimes will show you values that are 
 very, very close to correct, but not exactly.
 
-Strings (text)
+## Strings
 
-Python isn't just a calculator. You can create text objects on the fly by typing text, enclosed in either single ('), double ("), or triple (""" or ''') quotes. These are called strings (for historical reasons, not because they are very stringy):
+Python isn't just an arithmetic calculator. You can also create objects that represent
+written text. For example.
 
+```python
 >>> "Python is named after Monty Python"
-Out[19]: 'Python is named after Monty Python'
->>> '''This is text enclosed in a triple single quote!'''
-Out[20]: 'This is text enclosed in a triple single quote!'
->>> """Triple quoted text can include quotes in it (like this: ") without confusing Pythons"""
-Out[21]: 'Triple quoted text can include quotes in it (like this: ") without confusing Pythons'
+'Python is named after Monty Python'
+>>> 'This is a string with single quotes'
+'This is a string with single quotes'
+>>> '''This is a string with triple quotes'''
+'This is a string with triple quotes'
+```
+
+This is the text equivalent to typing numbers and getting them back again. Notice that
+simply typing naked text does not do the same thing:
+
+```python
+>>> Python is named after Monty Python
+Traceback (most recent call last):
+  module exec_46 line 1
+    Python is named after Monty Python
+                  ^
+SyntaxError: invalid syntax
+```
+
+In order to create a text object in Python, you have to *enclose* the text in 
+quotation marks. It doesn't matter what kind of quotation marks you use, but you 
+are required to use the same style at the beginning and end of each text object.
+
+### Errors
+
+By the way, you should get used to seeing errors like this. Errors like this just 
+mean that the Python system can't make any sense of what you have typed. Don't give
+up when you get an error. Read the error carefully and try to figure out what the
+problem is.
+
+In Python, and *most* programming languages, text objects like this are called *strings*.
+
+Pro tip: if you want to create a string object that contains a ```"``` character, use the
+single quotes at the start and end of the string. If you use ```"``` characters to define
+the string, then any ```"``` characters *inside* the string will confuse Python, because
+it will assume they mark the *end* of the string.
+
+Strings can be assigned to variables just like numbers can:
+
+```python
 >>> myname = "Mr. Dennison"
 >>> myname
-Out[23]: 'Mr. Dennison'
+'Mr. Dennison'
+```
+
+You can even do some limited "math" operations on them:
+
+```python
+>>> verb = "likes"
+>>> verb = " likes"
+>>> object = " programming!"
+>>> myname + verb + object
+'Mr. Dennison likes programming!'
+```
+
+
 Collections
 
 One of Python's strengths is that it very good at handling lots of objects at once. One way Python lets you do this is by putting objects (like numbers or strings) into lists:
