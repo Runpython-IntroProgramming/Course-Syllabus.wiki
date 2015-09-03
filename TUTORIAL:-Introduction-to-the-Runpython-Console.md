@@ -5,7 +5,8 @@ To open the console, visit the [Runpython Console](http://runpython.com/brythonc
 There will be a (relatively) short pause while the Python system loads, then:
 
 ```
-Brython 3.2.0 on Netscape 5.0 (X11; CrOS x86_64 7262.52.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.86 Safari/537.36
+Brython 3.2.0 on Netscape 5.0 (X11; CrOS x86_64 7262.52.0) AppleWebKit/537.36 
+(KHTML, like Gecko) Chrome/45.0.2454.86 Safari/537.36
 >>> 
 ```
 
@@ -15,32 +16,84 @@ Click to the right of the bottom set of ">>>" brackets. This is where you will d
 
 Start by typing some numbers. Press return or enter when you are done with each number. Try typing numbers with and without decimal points. You can even enter complex numbers! Each time you type a number, Python creates an object in the computer's memory that represents the number, then it shows you the value. Once Python has shown you the value, it throws the number away and forgets all about it!
 
-Your window might look something like this (the number with the j is imaginary):
+Your window might look something like this:
 
+```
 >>> 3
-Out[3]: 3
->>> 3.
-Out[4]: 3.0
+3
+>>> 3.0
+3.0
 >>> 55532235
-Out[5]: 55532235
+55532235
 >>> 234234.23423525
-Out[6]: 234234.23423525
+234234.23423525
 >>> 32j
-Out[7]: 32j
-If you want to keep your numbers around, you have assign them to variable names using the assignment operator: = . This is sort of like using the M+ key on your calculator:
+32j
+```
 
+That seems pretty tame. So this Python terminal looks like a web site where if you type something,
+it just gives it back to you. Notice where you typed ```32j```? Try typing some other combinations.
+
+```
+>>> 32d
+Traceback (most recent call last):
+  module exec_46 line 1
+    32d
+    ^
+SyntaxError: invalid syntax
+>>> 32a
+Traceback (most recent call last):
+  module exec_46 line 1
+    32a
+    ^
+SyntaxError: invalid syntax
+```
+
+OK, so it turns out that ```j``` is special. Does it matter where you put it?
+
+```
+>>> j32
+Traceback (most recent call last):
+NameError: j32
+>>> 3j2
+Traceback (most recent call last):
+  module exec_46 line 1
+    3j2
+    ^
+SyntaxError: invalid syntax
+```
+
+Apparently, it does.
+
+So it turns out that ```j``` has a special meaning, but only when it appears at the end of a number.
+In Python, the ```j``` signifies the square root of ```-1```, or what math type people refer
+to as ```i```. 
+
+## Saving Numbers
+
+Typing numbers and getting them back isn't all that interesting!
+
+If you want to keep your numbers around, you can assign them to names using the assignment 
+operator: ```=``` . 
+
+```
 >>> a = 1
 >>> b = 23.5
 >>> c = 0.1
 >>> d = 0.2
 >>> pi = 3.14159
 >>> num77 = 77
->>> a
-Out[12]: 1
->>> b
-Out[13]: 23.5
->>> pi
-Out[14]: 3.14159
+```
+
+A couple of things to notice about this example
+
+1. Python isn't just giving the numbers back to you.
+2. The ```=``` isn't *exactly* like the equals sign that you may be familiar with from 
+algebra.
+
+
+
+
 Variable names must begin with a letter (upper or lower case) and can be as long as you like, and may contain underscore characters or numerals (but not as the first character). Since there a lot of variable names that you could imagine, this is like having as many M+ keys on a calculator as you want.
 
 When you assign variables using the = character, it's not the same as an equation that you are used to seeing in algebra. In Python, the = character means that you are creating a name that will be used to refer to an object in computer memory (like a number). The name always appears on the left hand side of the sign and the object is on the right. Always.
