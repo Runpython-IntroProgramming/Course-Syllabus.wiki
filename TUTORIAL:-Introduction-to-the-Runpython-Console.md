@@ -69,6 +69,19 @@ So it turns out that ```j``` has a special meaning, but only when it appears at 
 In Python, the ```j``` signifies the square root of ```-1```, or what math type people refer
 to as ```i```. 
 
+---
+### Questions (aka: things that might appear on a test)
+
+1. You want to divide $5.00 between four people. How much does each person get?
+*Write a Python expression* to calculate this. (answer is $1.25)
+2. An elevator has a capacity of 1000 lb. If an average person weighs 180 lb, 
+how many people can safely ride the elevator. *Write an expression in Python* to
+calculate this. (answer is 5)
+3. What does the ```**``` operator do in Python? For example, ```2**3```. 
+4. What does the ```**``` operator do in Python? For example, ```8%3```.
+---
+
+
 ## Saving Numbers
 
 Typing numbers and getting them back isn't all that interesting!
