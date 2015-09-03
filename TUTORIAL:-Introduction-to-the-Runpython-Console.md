@@ -4,7 +4,7 @@ To open the console, visit the [Runpython Console](http://runpython.com/brythonc
 
 There will be a (relatively) short pause while the Python system loads, then:
 
-```
+```python
 Brython 3.2.0 on Netscape 5.0 (X11; CrOS x86_64 7262.52.0) AppleWebKit/537.36 
 (KHTML, like Gecko) Chrome/45.0.2454.86 Safari/537.36
 >>> 
@@ -18,7 +18,7 @@ Start by typing some numbers. Press return or enter when you are done with each 
 
 Your window might look something like this:
 
-```
+```python
 >>> 3
 3
 >>> 3.0
@@ -34,7 +34,7 @@ Your window might look something like this:
 That seems pretty tame. So this Python terminal looks like a web site where if you type something,
 it just gives it back to you. Notice where you typed ```32j```? Try typing some other combinations.
 
-```
+```python
 >>> 32d
 Traceback (most recent call last):
   module exec_46 line 1
@@ -51,7 +51,7 @@ SyntaxError: invalid syntax
 
 OK, so it turns out that ```j``` is special. Does it matter where you put it?
 
-```
+```python
 >>> j32
 Traceback (most recent call last):
 NameError: j32
@@ -76,7 +76,7 @@ Typing numbers and getting them back isn't all that interesting!
 If you want to keep your numbers around, you can assign them to names using the assignment 
 operator: ```=``` . 
 
-```
+```python
 >>> a = 1
 >>> b = 23.5
 >>> c = 0.1
@@ -89,34 +89,59 @@ A couple of things to notice about this example
 
 1. Python isn't just giving the numbers back to you.
 2. The ```=``` isn't *exactly* like the equals sign that you may be familiar with from 
-algebra.
+algebra. In algebra the equals sign means that whatever is on the left is exactly the same
+as whatever is on the right. In Python, the equal sign means that whatever is on the right 
+(a number in our examples) can be referred to, or recalled, by using the *name* given on 
+the left. In programming, a *name* is usually referred to as a *variable*. 
 
+Again, the meaning of *variable* in Python is very different from the meaning in algebra.
+In Algebra, the variable symbolizes a number that is unknown and the equal sign is used
+to create an *equation*. In Python, the variable is just a name that we can use to refer
+to a number, or some other piece of data in the computer.
 
+Variable names must begin with a letter (upper or lower case) and can be as long as you like, and may contain underscore characters or numerals (but not as the first character). 
 
+Again, in Python, the ```=``` character means that you are creating a name that will be 
+used to refer to an object in computer memory (like a number). The name always appears 
+on the left hand side of the ```=``` sign and the object is on the right. Always.
 
-Variable names must begin with a letter (upper or lower case) and can be as long as you like, and may contain underscore characters or numerals (but not as the first character). Since there a lot of variable names that you could imagine, this is like having as many M+ keys on a calculator as you want.
+## Math (yay!)
 
-When you assign variables using the = character, it's not the same as an equation that you are used to seeing in algebra. In Python, the = character means that you are creating a name that will be used to refer to an object in computer memory (like a number). The name always appears on the left hand side of the sign and the object is on the right. Always.
+First of all, notice that you can recover a number that you have saved in a variable
+by simply typing the variable name (and pressing ```enter```):
 
-Math (ugh)
+```python
+>>> a
+1
+>>> b
+23.5
+```
 
-As you might expect, Python can actually do things with those numbers.
+As you might expect, Python can actually do useful things with those numbers.
 
->>> a*b
-Out[44]: 23.5
+```python
+>>> a
+1
+>>> b
+23.5
 >>> a*b # multiplication
-Out[45]: 23.5
->>> a/b # division
-Out[46]: 0.042553191489361701
->>> a//b # integer division
-Out[47]: 0.0
->>> b//a
-Out[48]: 23.0
->>> (3+5)*pi/43.0 # Parentheses are good too
-Out[49]: 0.5844818604651163
->>> c + d
-Out[50]: 0.30000000000000004
-As you can see in the last example (go back and refer to the values assigned to c and d), simple arithmetic with floating point (decimal) numbers can lead to some interesting surprises. This is because many decimal fractions (numbers with a decimal part) can not be perfectly represented in binary. And since binary is the only way computers can really do math (under the hood), they sometimes will show you values that are very, very close to correct, but not exactly.
+23.5
+>>> b/a # division
+23.5
+>>> b//a # integer division
+23.0
+>>> (3+5)*pi/43.6 # parentheses are good too
+0.5764385321100917
+>>> c+d
+0.30000000000000004
+```
+
+As you can see in the last example (go back and refer to the values assigned to c and d), 
+simple arithmetic with floating point (decimal) numbers can lead to some interesting 
+surprises. This is because many decimal fractions (numbers with a decimal part) can 
+not be perfectly represented in binary. And since binary is the only way computers 
+can really do math (under the hood), they sometimes will show you values that are 
+very, very close to correct, but not exactly.
 
 Strings (text)
 
