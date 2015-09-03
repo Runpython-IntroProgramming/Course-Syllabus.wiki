@@ -113,10 +113,10 @@ on the left hand side of the ```=``` sign and the object is on the right. Always
 2. Would ```val1 = val2 = 33``` be considered valid Python? (Note: you will
 need to try it out!)
 3. Does the following code make sense?
-   ```python
-   a = 5
-   b = a
-   ```
+```python
+a = 5
+b = a
+```
 3. What is the final value of ```b``` in the previous question?
 4. What is the final value of ```a``` in the previous question?
 
