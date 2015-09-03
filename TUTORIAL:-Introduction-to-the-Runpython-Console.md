@@ -277,3 +277,15 @@ TypeError: Can't convert int to str implicitely
 In this example, the function is ```int``` and it attempts to convert an object
 into a number. It is not very smart...
 
+---
+### Questions
+
+In each case, make your own prediction, then try it out. Were you right? If not, 
+make sure you understand *why*!
+
+1. What will ```int('one') + 2``` do? 
+2. What will ```str(1) + "2"``` do? 
+3. What will ```str('1') + str(2)``` do? 
+4. What will ```int('1') + int(2)``` do? 
+
+---
