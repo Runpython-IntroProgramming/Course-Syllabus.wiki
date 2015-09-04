@@ -194,7 +194,7 @@ You may have noticed that Runpython has a ```LOAD``` button, but no ```SAVE``` b
 How can you save your programs to run later? This is where [Github](https://github.com)
 comes in.
 
-Before you continue, you will have to create an free account on Github. Go ahead and do this
+Before you continue, you will have to create a free account on Github. Go ahead and do this
 now if you haven't already. I'll wait for you...
 
 1. Log in to your Github account. Your main page should display a button labeled "New repository".
