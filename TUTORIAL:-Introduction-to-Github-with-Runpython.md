@@ -159,3 +159,90 @@ The format *method* can be used on any string. The *arguments* passed to the for
 the original string. 
 
 If you are not completely sure how this works, try making up some simple examples of your own.
+
+---
+### Questions
+
+In each case, make your own prediction, then try it out. Were you right? If not, 
+make sure you understand *why*!
+
+1. Consider the following program:
+
+    ```python
+s = "{0}"
+print(s.format(1))
+```
+What (if anything) will be displayed in the right-hand pane?
+
+
+2. Consider the following program:
+
+    ```python
+s = "{0} and {1} and {0}"
+x = 15
+y = 10
+print(s.format(x,y))
+```
+
+What (if anything) will be displayed in the right-hand pane?
+
+---
+
+## Saving Your Work on Github
+
+You may have noticed that Runpython has a ```LOAD``` button, but no ```SAVE``` button.
+How can you save your programs to run later? This is where [Github](https://github.com)
+comes in.
+
+Before you continue, you will have to create an free account on Github. Go ahead and do this
+now if you haven't already. I'll wait for you...
+
+1. Log in to your Github account. Your main page should display a button labeled "New repository".
+Ask for help if you don't see this. Press this button. 
+
+2. Give your repository a *name* (keep it short and sweet). "test" might be
+a good name. 
+
+3. **Check** the box that says, "Initialize this repository with a README".
+
+4. Press the button that says, "Create repository".
+
+5. If you used "test" as the name of your new repository, you should see a bold line that 
+says, "test/+". Click on the "+" to create a new file.
+
+6. In the box that says "Name your file...", type a name for the file. You will be creating
+a Python program, so the name should end in ".py". The name "test.py" might be a good one to
+use.
+
+7. If everything has gone well, you should now be in an editor for the file you created. You
+can enter something short for now, like:
+
+   ```python
+# test program by Joe Programmer
+```
+
+8. Save, or *commit* the changed file by pressing the big button at the bottom of the page 
+that reads, "Commit new file". You can (optionally) add a comment about the new file before
+pressing the button.
+
+9. Github will now show you a list of files in your repository. It should include ```README.md```
+and ```test.py```. Click on ```test.py```.
+
+10. Github now shows you the file you just created. There is a button that allows you to edit
+it again, if you wish. Click on the **URL**, highlight it, then copy it using command-c or 
+ctrl-c.
+
+11. Return to [Runpython](http://runpython.com). Paste your Github file URL into the edit
+window at the upper left of the page and press ```LOAD```. If everything is working correctly,
+you should see a copy of your new program in the left-hand pane. Now you can edit and improve
+your program in Runpython.
+
+12. To save your program back to Github, press the ```LOGIN``` button and give Github 
+permission to work with Runpython.com. Now when you return to Runpython.com, you should see
+a ```COMMIT``` button at the top of the screen.
+
+13. As you continue to work on your program you can *save* your work back to Github at 
+any time by pressing the ```COMMIT``` button. Try making a change in Runpython now, ```COMMIT```
+it and verify that the changes appeared on the Github web site. 
+
+ALL of your work in this course will be saved to Github in this way.
