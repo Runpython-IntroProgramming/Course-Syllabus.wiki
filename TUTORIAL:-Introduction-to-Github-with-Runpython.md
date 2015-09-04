@@ -75,7 +75,7 @@ make sure you understand *why*!
 
 1. Consider the following program:
 
-```python
+    ```python
 a = 1
 b = 2
 c = a + b
@@ -86,7 +86,7 @@ What (if anything) will be displayed in the right-hand pane?
 
 2. Consider the following program:
 
-```python
+    ```python
 product = x * y
 x = 15
 y = 10
