@@ -168,7 +168,7 @@ very, very close to correct, but not exactly.
 how many people can safely ride the elevator. *Write an expression in Python* to
 calculate this. (answer is 5)
 3. What does the ```**``` operator do in Python? For example, ```2**3```. 
-4. What does the ```**``` operator do in Python? For example, ```8%3```.
+4. What does the ```%``` operator do in Python? For example, ```8%3```.
 
 ---
 
