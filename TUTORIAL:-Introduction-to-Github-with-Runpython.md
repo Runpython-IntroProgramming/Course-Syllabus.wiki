@@ -9,12 +9,55 @@ to *repeat* that process, then you have to type the statements in all over again
 A Python *program* is just a *saved* sequence of Python statements that you can execute over and
 over again. 
 
-Let's try an example. Visit [Runpython](http://runpython.com). You will see two large panes. The 
+Visit [Runpython](http://runpython.com). You will see two large panes. The 
 left-hand pane is a place where you can type Python statements. The right-hand pane is where
-Python will show you the results. 
+Python will show you the results. Click on the line of code that is already in the left-hand
+pane and delete it so you have an empty window to work with.
 
 Unlike the Python console, the results of your Python statements will **not** appear 
 immediately after each statement in the program. Instead, they will appear in the right-hand
 pane. 
+
+Let's try a simple example:
+
+In the left-hand pane, type the number 10, then ```enter``` to make a new line:
+
+```python
+10
+```
+
+Right away you should notice that Python ```doesn't``` respond with:
+
+```python
+10
+``` 
+
+on the next line. In fact, it doesn't do anything at all!
+
+## Running Programs
+
+You can enter all the Python commands you want in the left-hand pane, but Python won't even *look*
+at them until you press the ```>``` button at the top of the screen to run the program.
+
+Press the ```>``` button!
+
+Uh oh.. did nothing happen *again*?
+
+The second important difference between running Python programs and using the Python console
+is that Python programs don't keep regurgitating the values of objects that you create. So
+your program created the number ```10```, but didn't tell you anything.
+
+## Displaying Output
+
+If you want your program to *tell* you something, you have to use the Python ```print``` 
+function. Try entering this code in the left-hand pane (delete whatever was already
+there, first):
+
+```python
+a = 10
+print(a)
+```
+
+Now run the program. You should see the number ```10``` appearing in the right-hand pane.
 
 
