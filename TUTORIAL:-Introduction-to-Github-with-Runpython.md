@@ -83,6 +83,7 @@ print(c)
 ```
 What (if anything) will be displayed in the right-hand pane?
 
+
 2. Consider the following program:
 
 ```python
@@ -117,7 +118,9 @@ Run the program and see what happens.
 
 The ```input``` function stops Python and waits for the person running the program to type 
 something on the keyboard (followed by ```enter```). The function *returns* a *string* object
-that is the same text that the user typed.
+that is the same text that the user typed. In the example above, the text the user typed
+is *assigned* to the variable called ```name``` using the ```=``` (remember: the variable
+name on the left becomes a substitute for whatever is on the right).
 
 Here is a larger example that uses both ```input``` and ```print```. Erase your current program 
 (when you're ready) and copy/paste this one in and try it out:
