@@ -60,4 +60,13 @@ print(a)
 
 Now run the program. You should see the number ```10``` appearing in the right-hand pane.
 
+## A BIG Idea
 
+One super important idea to remember about your programs is that Python starts working at the
+**TOP** of your program and goes **DOWN** from there, line by line, *interpreting* your
+Python commands as it goes. Python commands are **not** executed simultaneously, or in some
+random order. Always top to bottom.
+
+---
+
+Questions
