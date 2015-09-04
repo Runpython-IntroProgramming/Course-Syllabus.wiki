@@ -143,3 +143,19 @@ print("Hello, {0}. You are looking quite frisky today!".format(user))
 
 print("Good bye!")
 ```
+
+If you look at this example you will notice something new: ```format```
+
+This example shows how some Python objects, like strings, have functions associated with them.
+In this example, ```s``` was used to refer to a string ("{0} bottles..."). When ```s``` was
+printed, the parts of the string with ```{0}``` were replaced by values from other variables.
+
+```python
+print(s.format(a, a-1))
+```
+
+The format *method* can be used on any string. The *arguments* passed to the format method
+(```a``` and ```a-1``` in this case) will replace the ```{0}``` and ```{1}``` sections inside
+the original string. 
+
+If you are not completely sure how this works, try making up some simple examples of your own.
