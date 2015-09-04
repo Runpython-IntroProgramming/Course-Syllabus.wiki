@@ -11,7 +11,7 @@ essential for understanding and completing the related challenges. In addition, 
 in the tutorials will be used as the basis for many of the tests in the course.
 
 * *Tutorial*: [Introduction to the Runpython Console](./TUTORIAL:-Introduction-to-the-Runpython-Console).
-* *Tutorial*: Introduction to Github and Runpython.
+* *Tutorial*: [Introduction to Github and Runpython](./TUTORIAL:-Introduction-to-Github-with-Runpython).
 * *LEVEL I*: [Hello, world](https://github.com/HHS-IntroProgramming/Hello-world)
 * *Tutorial*: Variables, Input and Output using Runpython Console.
 * *LEVEL I*: [Hello, friend](https://github.com/HHS-IntroProgramming/Hello-friend)
