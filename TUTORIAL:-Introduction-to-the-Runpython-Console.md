@@ -289,3 +289,5 @@ make sure you understand *why*!
 4. What will ```int('1') + int(2)``` do? 
 
 ---
+
+**Now you are ready to write your [first programs](./TUTORIAL:-Introduction-to-Github-with-Runpython).
