@@ -68,5 +68,75 @@ Python commands as it goes. Python commands are **not** executed simultaneously,
 random order. Always top to bottom.
 
 ---
+### Questions
 
-Questions
+In each case, make your own prediction, then try it out. Were you right? If not, 
+make sure you understand *why*!
+
+1. Consider the following program:
+
+```python
+a = 1
+b = 2
+c = a + b
+print(c)
+```
+What (if anything) will be displayed in the right-hand pane?
+
+2. Consider the following program:
+
+```python
+product = x * y
+x = 15
+y = 10
+print(product)
+```
+
+What (if anything) will be displayed in the right-hand pane?
+
+---
+
+## Accepting Input
+
+So far, your programs haven't been *interactive*. That is, they behave in a very predictable
+way and always display the same thing. Programs get a lot more interesting if the person
+running the program gets to interact with it somehow. 
+
+Ask the user for input by using the ```input``` function.
+
+Delete any code in the left-hand pane and copy/paste the following program:
+
+```python
+name = input("What is your name? ")
+print("Hi, " + name + ". I like you :)")
+```
+
+Run the program and see what happens. 
+
+## input
+
+The ```input``` function stops Python and waits for the person running the program to type 
+something on the keyboard (followed by ```enter```). The function *returns* a *string* object
+that is the same text that the user typed.
+
+Here is a larger example that uses both ```input``` and ```print```. Erase your current program 
+(when you're ready) and copy/paste this one in and try it out:
+
+```python
+
+a = 99 # Start with the usual number of bottles
+
+# What do we want to say
+s = "{0} bottles on the wall. {0} bottles. Take one down, now there are only {1} bottles left"
+print(s.format(a, a-1))
+a = 98  # Now say it with a few different numbers to start with
+print(s.format(a, a-1))
+a = 97
+print(s.format(a, a-1))
+
+user = input("Please tell me your first name: ")
+
+print("Hello, {0}. You are looking quite frisky today!".format(user))
+
+print("Good bye!")
+```
