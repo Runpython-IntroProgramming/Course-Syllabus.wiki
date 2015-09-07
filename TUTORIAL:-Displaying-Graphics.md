@@ -138,6 +138,8 @@ Try adding the following line to see this:
 
 Notice that the position of the new rectangle is given as a **pair** of numbers *in parentheses*.
 
+Don't forget to check out the [documentation on ```Sprite```](http://brythonserver.github.io/ggame/#ggame.Sprite)
+
 ### Screen Coordinates
 
 The numbers given for the coordinates are the *horizontal* location in pixels, followed by the 
