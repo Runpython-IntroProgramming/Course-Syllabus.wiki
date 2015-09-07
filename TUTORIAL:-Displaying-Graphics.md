@@ -71,11 +71,80 @@ black = Color(0x000000, 1.0)
 
 # Define a line style that is a thin (1 pixel) wide black line
 thinline = LineStyle(1, black)
+# A graphics asset that represents a rectangle
+rectangle = RectangleAsset(50, 20, thinline, blue)
 
-Sprite(RectangleAsset(50, 20, thinline, blue))
+# Now display a rectangle
+Sprite(rectangle)
 
 myapp = App()
 myapp.run()
+
 ```
 
+What do all these new functions do? 
 
+### Color
+
+First of all, the import lines at the start of the file (which is where all of your
+imports should appear, by the way) allow us to use many more functions from ```ggame```.
+
+Next, there are several lines like this: ```red = Color(0xff0000, 1.0)```
+
+Each of these creates a ```Color``` object and then assigns it to a name. The code that 
+you find *inside* the parentheses is called arguments to the function. Arguments are
+separated by commas and the number of arguments depends on what the function is. If we 
+look at [the definition of Color](http://brythonserver.github.io/ggame/#ggame.Color), we 
+see that there is a short example given, and that the two arguments are known as ```color```
+and ```alpha```. The ```color``` argument is a number in hexadecimal (like 0xff0000) that 
+has three parts corresponding to the red, green and blue components of the color. If you 
+want to see examples of hexadecimal color codes, you can find these on the Internet
+(Google is your friend here).
+
+The second argument, ```alpha```, is a floating point number between 0.0 and 1.0 that 
+says how transparent you want the color to be. 1.0 is opaque and 0.0 is transparent.
+
+### LineStyle
+
+Next, there is ```thinline = LineStyle(1, black)```, which creates an object that 
+represents the color and width of a line. This does not actually *create* any lines, but
+rather represents a template for future lines.
+
+### RectangleAsset
+
+Next, we use the predefined colors and line style to create a graphical rectangle
+object: ```rectangle = RectangleAsset(50, 20, thinline, blue)```. Check out the
+[documentation on the RectangleAsset](http://brythonserver.github.io/ggame/#ggame.RectangleAsset).
+
+The arguments to the ```RectangleAsset``` are ```width```, ```height```, ```line``` and ```fill```.
+In our case, we used the line style and color that we already created, and typed in numbers
+for ```width``` (50 pixels) and ```height``` (20 pixels).
+
+Like the line style before it, creating a RectangleAsset alone does not produce graphics on the 
+screen. In order to do that, we have to create a [Sprite](http://brythonserver.github.io/ggame/#ggame.Sprite).
+
+### Sprite
+
+Compared to the previous objects, making a ```Sprite``` is pretty easy: ```Sprite(rectangle)```.
+
+This will create a real displayable object, using the rectangle object as a template. By default, 
+the sprite will be displayed at the origin of the screen coordinate system, which is the 
+upper left corner of the screen. You can override this by adding a pair of x,y coordinates to
+the argument list.
+
+Try adding the following line to see this:
+
+```Sprite(rectangle, (200, 50))```  (add it below the other Sprite function reference)
+
+Notice that the position of the new rectangle is given as a **pair** of numbers *in parentheses*.
+
+### Screen Coordinates
+
+The numbers given for the coordinates are the *horizontal* location in pixels, followed by the 
+*vertical* location in pixels. The horizontal positions are always positive numbers, measured
+from the *left side* of the screen. The vertical positions are always positive numbers, measured
+from the *top* of the screen. 
+
+Notice that the vertical position does not work exactly like the "y-coordinate" in mathematics. 
+This is common in computer graphics and has origins in the early days of computer graphics and
+television technology. Get used to it!
