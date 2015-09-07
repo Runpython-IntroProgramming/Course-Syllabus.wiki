@@ -232,14 +232,13 @@ and ```test.py```. Click on ```test.py```.
 it again, if you wish. Click on the **URL**, highlight it, then copy it using command-c or 
 ctrl-c.
 
-11. Return to [Runpython](http://runpython.com). Paste your Github file URL into the edit
-window at the upper left of the page and press ```LOAD```. If everything is working correctly,
-you should see a copy of your new program in the left-hand pane. Now you can edit and improve
-your program in Runpython.
-
-12. To save your program back to Github, press the ```LOGIN``` button and give Github 
+11. Return to [Runpython](http://runpython.com). Press the ```LOGIN``` button and give Github 
 permission to work with Runpython.com. Now when you return to Runpython.com, you should see
 a ```COMMIT``` button at the top of the screen.
+
+12. Paste your Github file URL into the edit window at the upper left of the page and press 
+```LOAD```. If everything is working correctly, you should see a copy of your new program 
+in the left-hand pane. Now you can edit and improve your program in Runpython.
 
 13. As you continue to work on your program you can *save* your work back to Github at 
 any time by pressing the ```COMMIT``` button. Try making a change in Runpython now, ```COMMIT```
