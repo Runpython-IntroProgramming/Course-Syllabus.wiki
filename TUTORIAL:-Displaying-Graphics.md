@@ -156,3 +156,14 @@ television technology. Get used to it!
 Visit the [```ggame``` documentation](http://brythonserver.github.io/ggame/) to see all of the
 asset types supported by ```ggame```.
 
+---
+### Questions
+
+Add code to ```tutorial1.py``` while trying the following:
+
+1. Modify ```tutorial1.py``` to display two *overlapping* squares.
+2. Modify ```tutorial1.py``` to display a blue ellipse.
+3. Modify ```tutorial1.py``` to display a red polygon that completely covers the blue ellipse.
+4. Modify your answer to the previous question to make the polygon partially transparent.
+
+---
