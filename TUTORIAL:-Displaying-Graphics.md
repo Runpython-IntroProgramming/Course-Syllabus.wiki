@@ -26,7 +26,8 @@ myapp.run()
 Commit the changes, then copy the contents of your browser's URL window (it should look
 something like ```https://github.com/yourusername/empty-app/blob/master/tutorial1.py```).
 
-Switch to (Runpython.com)[http://runpython.com], paste the URL into the window at the top, 
+Switch to [Runpython.com(http://runpython.com), ```LOGIN``` with Github (if you haven't 
+already), then paste the URL into the window at the top, 
 LOAD it, then ```>``` it.
 
 If this is the first time you have run a graphical program from runpython.com, then your browser
@@ -53,5 +54,8 @@ the name of the method *with a pair of parenthesis* following.
 ## Fill With Graphics
 
 Unfortunately, there is currently no way to display graphics while working with the Runpython Console,
-so we will have to write short programs like this, instead.
+so we will have to write short programs like this instead.
+
+Modify your program (tutorial1.py) to look like the following (make changes in runpython.com, then
+press ```COMMIT``` to save them):
 
