@@ -44,12 +44,15 @@ this line of code imports it and allows us to use it.
 
 The second line, ```myapp = App()```, runs the imported ```App()``` function to create a  new
 ```App``` object in the computer's memory. The object is assigned to the ```myapp``` name. Note
-that the ```myapp``` name could be *any* legal Python name.
+that the ```myapp``` name could be *any* legal Python name. The ```App``` object will create
+a new graphics tab in your browser, display graphical objects for you and handle keyboard
+and mouse input.
 
 The second line, ```myapp.run()``` executes the ```run()``` function (technically called a 
 "method") that is attached to the ```App``` object. Notice that you have to run this method
 by referring first to the name of the object (```myapp```), then use the period character, then
-the name of the method *with a pair of parenthesis* following.
+the name of the method *with a pair of parenthesis* following. The ```App``` object doesn't start
+doing anything until you execute its ```run()``` method.
 
 ## Fill With Graphics
 
