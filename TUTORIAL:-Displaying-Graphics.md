@@ -150,3 +150,9 @@ from the *top* of the screen.
 Notice that the vertical position does not work exactly like the "y-coordinate" in mathematics. 
 This is common in computer graphics and has origins in the early days of computer graphics and
 television technology. Get used to it!
+
+## More!
+
+Visit the [```ggame``` documentation](http://brythonserver.github.io/ggame/) to see all of the
+asset types supported by ```ggame```.
+
