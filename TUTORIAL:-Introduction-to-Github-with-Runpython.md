@@ -183,7 +183,6 @@ x = 15
 y = 10
 print(s.format(x,y))
 ```
-
 What (if anything) will be displayed in the right-hand pane?
 
 3. Consider the following program:
@@ -195,7 +194,6 @@ s2 = "In 5 years you will be {0} years old."
 print(s1.format(age))
 print(s2.format(age + 5))
 ```
-
 Try this out in runpython. Why doesn't it work? What would you change to fix it?
 
 ---
