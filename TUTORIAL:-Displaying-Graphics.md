@@ -56,9 +56,6 @@ doing anything until you execute its ```run()``` method.
 
 ## Fill With Graphics
 
-Unfortunately, there is currently no way to display graphics while working with the Runpython Console,
-so we will have to write short programs like this instead.
-
 Modify your program (tutorial1.py) to look like the following (make changes in runpython.com, then
 press ```COMMIT``` to save them):
 
