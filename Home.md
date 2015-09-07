@@ -14,7 +14,7 @@ in the tutorials will be used as the basis for many of the tests in the course.
 * *Tutorial*: [Introduction to Github and Runpython](./TUTORIAL:-Introduction-to-Github-with-Runpython).
 * *LEVEL I*: [Hello, world](https://github.com/HHS-IntroProgramming/Hello-world)
 * *LEVEL I*: [Hello, friend](https://github.com/HHS-IntroProgramming/Hello-friend)
-* *Tutorial*: Simple graphics programming with ggame.
+* *Tutorial*: [Simple graphics programming with ggame](./TUTORIAL:-Displaying-Graphics).
 * *LEVEL I*: [Draw a Picture](.)
 * *Tutorial*: Lists and sequences using Runpython Console.
 * *LEVEL I*: [Calculate Pi](.)
