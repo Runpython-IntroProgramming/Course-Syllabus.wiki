@@ -177,7 +177,8 @@ inchlist = [20, 13, 1.0]
 
 3. Create a lambda function called ```mysum``` that adds two arguments together.
 
-   ```print(mysum(3, 5.5))
+   ```python
+print(mysum(3, 5.5))
 8.5
 ```
 
