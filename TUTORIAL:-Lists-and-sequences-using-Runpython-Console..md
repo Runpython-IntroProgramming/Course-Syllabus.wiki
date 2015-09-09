@@ -14,27 +14,32 @@ lets you do this is by putting objects (like numbers or strings) into lists:
 Once you have a list of things you can refer to individual items from the list, or sections of the list:
 
 ```python
->>> someevens[0]
-2
->>> someevens[5]  # This retrieves the sixth item (because the first one is the "zeroth")
-12
->>> someevens[0]  # This retrieves the zeroth (or first) item
-2
->>> someevens[5]  # The sixth item (zeroth is first)
-12
->>> someevens[5:7]  # Sixth up to but not including seventh
-[12, 14]
->>> someevens[5:]
-[12, 14, 16, 18, 20]
->>> someevens[:7]  # Can you figure out what this does?
-[2, 4, 6, 8, 10, 12, 14]
->>> someevens[7:5:-1]  # how about in reverse?
-[16, 14]
+>>> someevens[4]   # Get the fifth element
+10
+>>> someevens[4:]  # Get a list starting with the fifth element
+[10, 12, 14, 16, 18, 20]
+>>> someevens[:4]  # Get a list ending with the element just before the fifth
+[2, 4, 6, 8]
+>>> someevens[:]  # Get a list the starts at the beginning, and ends at the end
+[2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+>>> someevens[2:4]  # Get a list that starts at the third and ends with the element just before fifth.
+[6, 8]
+>>> someevens[4:2:-1]  # Get a list that starts with fifth and ends with one after the third (going in reverse).
+[10, 8]
 ```
 
-Notice that these examples include some comments in the code. The # character tells Python to ignore 
-everything that follows it on the line. This is how programmers leave comments on the code they write. 
-Python will ignore the comments.
+The act of copying sections from a list using the ```[]``` is called ```slicing```. The basic idea is:
+
+```[``` start index ```:``` end index ```:``` step or direction ```]```
+
+Omitting the start index means "from the beginning". Omitting the end means "to the end". Omitting
+the step means "increment go in order, element by element, from the beginning"
+
+The lists (or sub-lists) that are returned by these are actually *new list objects* that are copied from
+the original list object. One interesting consequence of this is that the best way to make a *copy* 
+of a complete list is to use the slicing syntax to return the entire original string. Like this:
+
+```listcopy = listoriginal[:]```
 
 You can change parts of a list too. Remember ```somelastnames```?:
 
@@ -49,7 +54,7 @@ You can change parts of a list too. Remember ```somelastnames```?:
 You can even assign variables to other variables, but it does not make a new copy of the object. 
 Both names will point *to the same list*. Try this:
 
-```
+```python
 >>> morelastnames = somelastnames   # morelastnames refers to the same object as somelastnames
 >>> print(morelastnames)
 ['Wilson', 'Ramalamadingdong', 'Jones']
