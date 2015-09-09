@@ -165,9 +165,22 @@ You could also use a builtin Python function, ```map```, to do a similar thing:
 [0.0, -9.166666666666666, -48.5, 16.666666666666668, 2.388888888888887]
 ```
 
-Try It!
+---
+### Questions
 
-Write your own lambda function that does some kind of conversion. Inches to centimeters? Pounds to kilograms? Dollars to pennies?
-Use your lambda function to convert a list of values like the example above.
-Write a lambda function that accepts two arguments.
-How would you write a lambda function that returns two values? You may have to do some research to figure it out.
+1. Write your own lambda function that converts inches to cm.
+2. Use your lambda function to convert the following list to cm:
+
+   ```python
+inchlist = [20, 13, 1.0]
+```
+
+3. Create a lambda function called ```mysum``` that adds two arguments together.
+
+   ```print(mysum(3, 5.5))
+8.5
+```
+
+4. Is it possible to write a lambda function that returns two values? You may have to research this!
+
+---
