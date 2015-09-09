@@ -16,7 +16,7 @@ in the tutorials will be used as the basis for many of the tests in the course.
 * *LEVEL I*: [Hello, friend](https://github.com/HHS-IntroProgramming/Hello-friend)
 * *Tutorial*: [Simple graphics programming with ggame](./TUTORIAL:-Displaying-Graphics).
 * *LEVEL I*: [Draw a Picture](https://github.com/HHS-IntroProgramming/Picture)
-* *Tutorial*: Lists and sequences using Runpython Console.
+* *Tutorial*: [Lists and sequences using Runpython Console](./TUTORIAL:-Lists-and-sequences-using-Runpython-Console).
 * *LEVEL I*: [Calculate Pi](.)
 * *LEVEL I*: [Dynamic Graphics](.)
 * *Tutorial*: Conditionals using Runpython.
