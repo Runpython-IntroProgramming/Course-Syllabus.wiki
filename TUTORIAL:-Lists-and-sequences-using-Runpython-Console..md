@@ -100,46 +100,71 @@ The list comprehension works something like this:
 
 If you need a quick way of generating a list of integers, use the built in range function:
 
+```python
 >>> hundred = range(1,100)
 >>> print(hundred)   # Python actually gave us an iterator
 range(1, 100)
 >>> print(list(hundred))   # To make an actual list from the iterator, use the list function with it
 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, ... 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99]
-Notice that when I first tried to print the result of range(1,100), Python just regurgitated the command that I originally used. The range function actually produces an iterator, which is a special Python object for making lists. Python won't actually bother making the list until you want it, however. You can tell Python to make an actual list from an iterator by using the iterator inside the list function.
+```
 
-You can zip two lists together and make a list of tiny tuples (a tuple is a special kind of list that can't be modified):
+Notice that when I first tried to print the result of range(1,100), Python just regurgitated the command that 
+I originally used. The range function actually produces an iterator, which is a special Python object for 
+making lists. Python won't actually bother making the list until you want it, however. You can tell Python 
+to make an actual list from an iterator by using the iterator inside the list function.
 
+You can zip two lists together and make a list of tiny tuples (a tuple is a special kind of list that can't 
+be modified):
+
+```python
 >>> evenodd = zip(someevens, someodds)
 >>> print(evenodd)   # evenodd is an iterator object
 <zip object at 0x103983d08>
 >>> print(list(evenodd))   # this turns evenodd into a list of even/odd number pairs
 [(2, 3), (4, 5), (6, 7), (8, 9), (10, 11), (12, 13), (14, 15), (16, 17), (18, 19), (20, 21)]
-Lambda functions
+```
 
-If you have a quick mathematical operation that you'd like to repeat with lots of different numbers you could make your own function. For example, if I want a quick way to convert degrees Fahrenheit to degrees Celsius:
+## Lambda Functions
 
+If you have a quick mathematical operation that you'd like to repeat with lots of different numbers you could 
+make your own function. For example, if I want a quick way to convert degrees Fahrenheit to degrees Celsius:
+
+```python
 >>> celsius = lambda f: (f-32.0)/1.8
 >>> print(celsius(32))
 0.0
 >>> print(celsius(70))
 21.1111111111
-The statement, lambda, generates a function object in computer memory. This function takes a single input argument or parameter, which f will point to. The behavior of the function is determined by the part following the colon: (f-32.0)/1.8. This will perform a little math on whatever argument is passed to the function and return the answer. Finally, this new function object will be assigned to the variable, celsius, so we can execute the function at any time by writing something like, celsius(100.0).
+```
 
-Putting it together
+The statement, ```lambda```, generates a function object in computer memory. This function takes a single 
+input argument or parameter, which f will point to. The behavior of the function is determined by the part 
+following the colon: ```(f-32.0)/1.8```. This will perform a little math on whatever argument is passed to the 
+function and return the answer. Finally, this new function object will be assigned to the variable, celsius, 
+so we can execute the function at any time by writing something like, ```celsius(100.0)```.
 
-Suppose I have a list of numbers that represent temperatures in Fahrenheit, and I would like to make a new list of the converted temperatures in Celsius. With my new celsius function and the list generating idea:
+## Putting it Together
 
+Suppose I have a list of numbers that represent temperatures in Fahrenheit, and I would like to make a new 
+list of the converted temperatures in Celsius. With my new celsius function and the list generating idea:
+
+```python
 >>> f_temperatures = [32.0, 15.5, -55.3, 62, 36.3]
 >>> c_temperatures = [celsius(x) for x in f_temperatures]
 >>> print(c_temperatures)
 [0.0, -9.1666666666666661, -48.5, 16.666666666666668, 2.3888888888888871]
-You could also use a builtin Python function, map, to do a similar thing:
+```
 
+You could also use a builtin Python function, ```map```, to do a similar thing:
+
+```python
 >>> c = map(celsius, f_temperatures)
 >>> print(c)   # map makes an iterator object
 <map object at 0x1039710b8>
 >>> print(list(c))  # and the iterator can be used to make a list
 [0.0, -9.166666666666666, -48.5, 16.666666666666668, 2.388888888888887]
+```
+
 Try It!
 
 Write your own lambda function that does some kind of conversion. Inches to centimeters? Pounds to kilograms? Dollars to pennies?
