@@ -93,8 +93,8 @@ like it in older languages.
 
 The list comprehension works something like this:
 
-```[``` <a rule for generating a list element from an existing element, ```x```> ```for x in``` 
-<the name of an existing list> ```]```.
+```[``` &lt;a rule for generating a list element from an existing element, ```x```&gt; ```for x in``` 
+&lt;the name of an existing list&gt; ```]```.
 
 ### The range() Function
 
