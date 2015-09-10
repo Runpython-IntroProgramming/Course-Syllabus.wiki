@@ -96,6 +96,18 @@ The list comprehension works something like this:
 ```[``` &lt;a rule for generating a list element from an existing element, ```x```&gt; ```for x in``` 
 &lt;the name of an existing list&gt; ```]```.
 
+### The sum() Function
+
+If you have a list of numbers, one easy way to get the *sum* of the numbers is to use the
+```sum()``` function:
+
+```python
+>>> nums = [1,2,3,4,5,6,7,8,9]
+>>> total = sum(nums)
+>>> total
+45
+```
+
 ### The range() Function
 
 If you need a quick way of generating a list of integers, use the built in range function:
@@ -184,4 +196,6 @@ print(mysum(3, 5.5))
 
 4. Is it possible to write a lambda function that returns two values? You may have to research this!
 
+5. Write one line of Python code that computes the sum of all counting numbers between 1 and 1000,
+   inclusive. *The answer should be 500500*.
 ---
