@@ -17,22 +17,22 @@ in the tutorials will be used as the basis for many of the tests in the course.
 * *Tutorial*: [Simple graphics programming with ggame](./TUTORIAL:-Displaying-Graphics).
 * *LEVEL I*: [Draw a Picture](https://github.com/HHS-IntroProgramming/Picture)
 * *Tutorial*: [Lists and sequences using Runpython Console](./TUTORIAL:-Lists-and-sequences-using-Runpython-Console).
-* *LEVEL I*: [Calculate Pi](.)
-* *LEVEL I*: [Dynamic Graphics](.)
+* *LEVEL I*: [Calculate Pi](https://github.com/HHS-IntroProgramming/Calculate-Pi)
+* *LEVEL I*: Dynamic Graphics
 * *Tutorial*: Conditionals using Runpython.
-* *LEVEL I*: [Conditional Game](.)
+* *LEVEL I*: Conditional Game
 * *Tutorial*: Looping using Runpython.
-* *LEVEL I*: [Multiplication Table](.)
-* *LEVEL II*: [FizzBuzz](.)
+* *LEVEL I*: Multiplication Table
+* *LEVEL II*: FizzBuzz
 * *Tutorial*: More graphics: assets and looping.
-* *LEVEL I*: [Billiards](.)
-* *LEVEL II*: [Gravity](.)
-* *LEVEL I*: [String Jumble](.)
-* *LEVEL II*: [Character Distribution](.)
-* *LEVEL II*: [Cryptography](.)
+* *LEVEL I*: Billiards
+* *LEVEL II*: Gravity
+* *LEVEL I*: String Jumble
+* *LEVEL II*: Character Distribution
+* *LEVEL II*: Cryptography
 * *Tutorial*: Advanced graphics with classes.
-* *LEVEL III*: [Conway's Game of Life](.)
-* *LEVEL III*: [Platformer Game](.)
-* *LEVEL III*: [Space Shooter](.)
+* *LEVEL III*: Conway's Game of Life
+* *LEVEL III*: Platformer Game
+* *LEVEL III*: Space Shooter
 * *FINAL PROJECT*: What would you like to do?
 
