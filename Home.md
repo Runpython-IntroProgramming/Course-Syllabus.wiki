@@ -20,7 +20,7 @@ in the tutorials will be used as the basis for many of the tests in the course.
 * *LEVEL I*: [Calculate Pi](https://github.com/HHS-IntroProgramming/Calculate-Pi)
 * *Tutorial*: [Programmed Graphics](./TUTORIAL:-Programmed-Graphics)
 * *LEVEL I*: [Plotting Sine and Cosine](https://github.com/HHS-IntroProgramming/Sine-Cosine)
-* *Tutorial*: Conditionals using Runpython.
+* *Tutorial*: [Conditionals using Runpython](./TUTORIAL:-Conditionals-Using-Runpython)
 * *LEVEL I*: Conditional Game
 * *Tutorial*: Looping using Runpython.
 * *LEVEL I*: Multiplication Table
