@@ -6,9 +6,7 @@ The basic idea of a conditional is to look at whether something is true or not, 
 make a decision based on that. For example, when you are getting dressed to go to school 
 in the morning you might look at the thermometer. Your logic might go something like this:
 
-```
-If the temperature is below 55 degrees (F) then wear something warm, otherwise something cooler.
-```
+    If the temperature is below 55 degrees (F) then wear a fleece, otherwise don't.
 
 To make it easier to see the structure of this decision, we might want to lay out the text a 
 little differently:
@@ -17,7 +15,7 @@ little differently:
 If the temperature is below 55 degrees (F) then
     wear a fleece
 otherwise
-    you don't need to wear a fleece
+    don't wear a fleece
 ```
 
 This is exactly the way Python likes to make its decisions, except it uses some very 
