@@ -6,7 +6,10 @@ The basic idea of a conditional is to look at whether something is true or not, 
 make a decision based on that. For example, when you are getting dressed to go to school 
 in the morning you might look at the thermometer. Your logic might go something like this:
 
-    If the temperature is below 55 degrees (F) then wear a fleece, otherwise don't.
+```
+If the temperature is below 55 degrees (F) 
+then wear a fleece, otherwise don't.
+```
 
 To make it easier to see the structure of this decision, we might want to lay out the text a 
 little differently:
@@ -65,7 +68,7 @@ else: # the only combination left is sunny and temperature >= 55
 
 This example only uses the ```and``` keyword. It will decide that the condition is True 
 only if **both** of the conditions are True. If one of them is False then the whole 
-thing is False. The ```or keyword (which isn't in this example) decides the condition 
+thing is False. The ```or``` keyword (which isn't in this example) decides the condition 
 is True if **either** of the conditions is True. The whole thing is False only if both 
 of them are False. You can combine conditions using ```and``` and ```or``` to your 
 heart's content by enclosing combinations of them in parenthesis to control the order 
