@@ -119,12 +119,14 @@ print("You should bring {0}.".format(clothes))
 
 Try this code on your own and play with it until you understand how it works.
 
-These all-in-one-line-conditional-statements are handy if you're simply setting a value to one of two
-            values, depending on the conditional test. For example, it is extremely handy for transforming lists:
-        </p>
-        <pre class="prettyprint lang-py">temperatures = [12, 46, 24, 67, 80, 26, 64, 24, 45, 40]
+These all-in-one-line-conditional-statements are handy if you're simply setting 
+a value to one of two values, depending on the conditional test. For example, it 
+is extremely handy for transforming lists:
+
+```python
+temperatures = [12, 46, 24, 67, 80, 26, 64, 24, 45, 40]
 howitfeels = ["{0} is Brr!".format(temp) if temp < 35 else temp for temp in temperatures]
-print(howitfeels)</pre>
-        <p>
-            Try this code on your own and play with it until you understand how it works.
-        </p>
+print(howitfeels)
+```
+
+Try this code on your own and play with it until you understand how it works.
