@@ -49,16 +49,16 @@ There are several ways of making decisions about objects. The example above used
             <dd>greater than or equal to</dd>
         </dl>
 
-            There are a few other things about the example above that you should know. The code that Python should
-            execute if the condition is true must be indented following the if statement. Likewise with the code
-            that follows the else (and these can consist of more than one line). Any statement that precedes an
-            indented block must end with a colon (or, looking
-            at it another way: any if or else statement must end with a colon).
-        </p>
-        <p>
-            You can combine conditionals using <code>and</code> and <code>or</code>, thus:
-        </p>
-        <pre class="prettyprint lang-py">temperature = float(input("What is the temperature outside? "))
+There are a few other things about the example above that you should know. The code that 
+Python should execute if the condition is true must be indented following the if statement. 
+Likewise with the code that follows the else (and these can consist of more than one line). 
+Any statement that precedes an indented block must end with a colon (or, looking
+at it another way: any if or else statement must end with a colon).
+
+You can combine conditionals using ```and``` and ```or```, thus:
+
+```python
+temperature = float(input("What is the temperature outside? "))
 weather = input("Is it raining or sunny outside? ")
 weather = weather.lower() # change to lower case
 if temperature < 55 and weather == "raining":
@@ -68,11 +68,12 @@ elif temperature < 55 and weather == "sunny":
 elif temperature >= 55 and weather == "raining":
     print("You should bring an umbrella.")
 else: # the only combination left is sunny and temperature >= 55
-    print("You should bring sunglasses.")</pre>
-        <p>
-            This example only uses the <code>and</code> keyword. It will decide that the condition is True only if
-            <strong>both</strong> of the conditions are True. If one of them is False then the whole thing is False.
-            The <code>or</code> keyword (which isn't in this example) decides the condition is True if
+    print("You should bring sunglasses.")
+```
+
+This example only uses the ```and``` keyword. It will decide that the condition is True 
+only if **both** of the conditions are True. If one of them is False then the whole 
+thing is False. <code>The or</code> keyword (which isn't in this example) decides the condition is True if
             <strong>either</strong> of the conditions is True. The whole thing is False only if both of them are False.
             You can combine conditions using <code>and</code> and <code>or</code> to your heart's content by enclosing
             combinations of them in parenthesis to control the order in which they are evaluated.
