@@ -290,4 +290,4 @@ make sure you understand *why*!
 
 ---
 
-**Now you are ready to write your [first programs](./TUTORIAL:-Introduction-to-Github-with-Runpython).**
+**Now you are ready to write your [first programs](./Introduction-to-Github-with-Runpython).**
