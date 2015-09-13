@@ -36,7 +36,7 @@ Try this code out yourself in runpython.com to see how it works.
 There are several ways of making decisions about objects. The example above used the 
 &lt; symbol, which means "less than". Here are some more:
 
-        <dl>
+<dl>
             <dt>&gt;</dt>
             <dd>greater than</dd>
             <dt>==</dt>
