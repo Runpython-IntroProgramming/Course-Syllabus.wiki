@@ -124,9 +124,10 @@ a value to one of two values, depending on the conditional test. For example, it
 is extremely handy for transforming lists:
 
 ```python
-temperatures = [12, 46, 24, 67, 80, 26, 64, 24, 45, 40]
-howitfeels = ["{0} is Brr!".format(temp) if temp < 35 else temp for temp in temperatures]
-print(howitfeels)
+>>> temperatures = [12, 46, 24, 67, 80, 26, 64, 24, 45, 40]
+>>> howitfeels = ["{0} is Brr!".format(temp) if temp < 35 else temp for temp in temperatures]
+>>> print(howitfeels)
+['12 is Brr!', 46, '24 is Brr!', 67, 80, '26 is Brr!', 64, '24 is Brr!', 45, 40]
 ```
 
 Try this code on your own and play with it until you understand how it works.
