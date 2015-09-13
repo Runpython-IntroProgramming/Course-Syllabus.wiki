@@ -34,20 +34,12 @@ Try this code out yourself in runpython.com to see how it works.
 There are several ways of making decisions about objects. The example above used the 
 &lt; symbol, which means "less than". Here are some more:
 
-<dl>
-            <dt>&gt;</dt>
-            <dd>greater than</dd>
-            <dt>==</dt>
-            <dd>is equal to (do NOT use the = symbol: that is used only to assign values!)</dd>
-            <dt>!=</dt>
-            <dd>is not equal to</dd>
-            <dt>is</dt>
-            <dd>is the same object as</dd>
-            <dt>&lt;=</dt>
-            <dd>less than or equal to</dd>
-            <dt>&gt;=</dt>
-            <dd>greater than or equal to</dd>
-        </dl>
+* **&gt;** greater than
+* **==** is equal to (do NOT use the = symbol: that is used only to assign values!)
+* **!=** is not equal to
+* **is** is the same object as
+* **&lt;=** less than or equal to
+* **&gt;=** greater than or equal to
 
 There are a few other things about the example above that you should know. The code that 
 Python should execute if the condition is true must be indented following the if statement. 
@@ -73,13 +65,14 @@ else: # the only combination left is sunny and temperature >= 55
 
 This example only uses the ```and``` keyword. It will decide that the condition is True 
 only if **both** of the conditions are True. If one of them is False then the whole 
-thing is False. <code>The or</code> keyword (which isn't in this example) decides the condition is True if
-            <strong>either</strong> of the conditions is True. The whole thing is False only if both of them are False.
-            You can combine conditions using <code>and</code> and <code>or</code> to your heart's content by enclosing
-            combinations of them in parenthesis to control the order in which they are evaluated.
-        </p>
-        <p>
-            This example also introduced the <code>elif</code> keyword, which lets you chain a series of conditionals
+thing is False. The ```or keyword (which isn't in this example) decides the condition 
+is True if **either** of the conditions is True. The whole thing is False only if both 
+of them are False. You can combine conditions using ```and``` and ```or``` to your 
+heart's content by enclosing combinations of them in parenthesis to control the order 
+in which they are evaluated.
+
+This example also introduced the ```elif``` keyword, which lets you chain a series of 
+conditionals
             together. This construct replaces the switch/case statement that you would be familiar with if you know 
             some older computer languages.
         </p>
