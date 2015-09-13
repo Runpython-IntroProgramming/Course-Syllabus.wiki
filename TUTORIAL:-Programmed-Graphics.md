@@ -1,6 +1,6 @@
 Return to the forked ```empty-app``` repository that you created in the [first graphics tutorial]
 (./TUTORIAL:-Displaying-Graphics). Add a new source file called ```tutorial2.py``` and open it 
-[runpython.com](http://runpython.com).
+in [runpython.com](http://runpython.com).
 
 Copy the following code into your editor:
 
