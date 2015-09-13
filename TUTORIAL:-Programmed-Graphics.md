@@ -55,6 +55,13 @@ xcoordinates = range(100, 600, 10)
 sprites = [Sprite(mycircle, (x, x*0.5 + 100)) for x in xcoordinates]
 ```
 
+You may notice that in the first list comprehension example above, the ```range``` function
+was used inside the list comprehension. In the example immediately above, the ```range``` function
+was used to create and initialize the ```xcoordinates``` variable first, then ```xcoordinates```
+was used inside the list comprehension. Both styles work the same way. There are many cases where
+there is more than one way to accomplish something in Python. You are free to choose the method
+that makes the most sense to you, or which leads to the most readable code.
+
 1. Try changing the way the ```xcoordinates``` variable is created. 
 2. Can you change the program to generate both a blue and red series of circles
    along different lines?
