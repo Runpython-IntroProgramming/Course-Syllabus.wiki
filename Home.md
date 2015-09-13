@@ -10,15 +10,15 @@ No credit is directly awarded for completing tutorials, but you will probably fi
 essential for understanding and completing the related challenges. In addition, review questions
 in the tutorials will be used as the basis for many of the tests in the course.
 
-* *Tutorial*: [Introduction to the Runpython Console](./TUTORIAL:-Introduction-to-the-Runpython-Console).
-* *Tutorial*: [Introduction to Github and Runpython](./TUTORIAL:-Introduction-to-Github-with-Runpython).
+* *Tutorial*: [Introduction to the Runpython Console](./Introduction-to-the-Runpython-Console).
+* *Tutorial*: [Introduction to Github and Runpython](./Introduction-to-Github-with-Runpython).
 * *LEVEL I*: [Hello, world](https://github.com/HHS-IntroProgramming/Hello-world)
 * *LEVEL I*: [Hello, friend](https://github.com/HHS-IntroProgramming/Hello-friend)
-* *Tutorial*: [Simple graphics programming with ggame](./TUTORIAL:-Displaying-Graphics).
+* *Tutorial*: [Simple graphics programming with ggame](./Displaying-Graphics).
 * *LEVEL I*: [Draw a Picture](https://github.com/HHS-IntroProgramming/Picture)
-* *Tutorial*: [Lists and sequences using Runpython Console](./TUTORIAL:-Lists-and-sequences-using-Runpython-Console).
+* *Tutorial*: [Lists and sequences using Runpython Console](./Lists-and-sequences-using-Runpython-Console).
 * *LEVEL I*: [Calculate Pi](https://github.com/HHS-IntroProgramming/Calculate-Pi)
-* *Tutorial*: [Programmed Graphics](./TUTORIAL:-Programmed-Graphics)
+* *Tutorial*: [Programmed Graphics](./Programmed-Graphics)
 * *LEVEL I*: [Plotting Sine and Cosine](https://github.com/HHS-IntroProgramming/Sine-Cosine)
 * *Tutorial*: [Conditionals using Runpython](./Conditionals-Using-Runpython)
 * *LEVEL I*: Conditional Game
