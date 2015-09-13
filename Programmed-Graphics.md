@@ -1,5 +1,5 @@
 Return to the forked ```empty-app``` repository that you created in the [first graphics tutorial]
-(./TUTORIAL:-Displaying-Graphics). Add a new source file called ```tutorial2.py``` and open it 
+(./Displaying-Graphics). Add a new source file called ```tutorial2.py``` and open it 
 in [runpython.com](http://runpython.com).
 
 Copy the following code into your editor:
@@ -20,7 +20,7 @@ myapp.run()
 
 This is a "skeleton" for creating a graphics program with ggame. It should look familiar to you.
 
-In the [lists and sequences](./TUTORIAL:-Lists-and-sequences-using-Runpython-Console) tutorial, you
+In the [lists and sequences](./Lists-and-sequences-using-Runpython-Console) tutorial, you
 learned about the Python *list comprehension*. For example, if you use the Python ```range``` 
 function to make a list of numbers (in the [runpython console](http://runpython.com/brythonconsole):
 
