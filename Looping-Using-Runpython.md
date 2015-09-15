@@ -50,8 +50,10 @@ But suppose the repeating statement needed to be more complicated. What if it co
 easily be expressed as a single statement, the way a list comprehension wants to see it? 
 We could *describe* the calculation like this:
 
-  for each number n between 2 and 11
-      print n squared
+```
+for each number n between 2 and 11
+    print n squared
+```
 
 That is almost exactly the way Python would like to have you do it:
 
