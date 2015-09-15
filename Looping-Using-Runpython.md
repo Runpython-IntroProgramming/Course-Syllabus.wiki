@@ -76,44 +76,44 @@ executing the code following the indented block.
 And don't forget: if you need to indent a block of code, be sure the line above the 
 block ends with a colon!
 
-            You can put as many lines of Python in the indented section as you need.
-        </p>
-        <p>
-            In this example, the indented code is executed with i=2, then again with i=3, then again with i=4, then
-            again with i=5, and so on until i=11. When the last number in the iterator has been used, the indented
-            block is <em>skipped altogether </em> and execution resumes following the indented block.
-        </p>
-        <p>
-            Although <code>for</code> loops are often written using a <code>range(start,finish)</code> statement,
-            you can use <code>for</code> with any kind of collection (a list, for example). Notice that the 
-            <code>for</code> loop does not
-            include a conditional test of any kind (as you might expect from C or C++): it just loops through 
-            collections of objects or iterators.
-        </p>
-        
-        <h3>While We are Thinking About It</h3>
-        <p>
-            A second kind of popular looping code in Python is the <code>while</code> loop. This type of loop is
-            very similar to loops available in C, C++ or Java. Let's look at an example.
-        </p>
-        <p>
-            Suppose you have money in your bank account. If you like to eat out for lunch you might be willing to spend
-            all your money to do it. Your thinking might go like this:
-        </p>
-        <pre>As long as I still have money,
+You can put as many lines of Python in the indented section as you need.
+
+In this example, the indented code is executed with i=2, then again with i=3, then 
+again with i=4, then again with i=5, and so on until i=11. When the last number in 
+the iterator has been used, the indented block is *skipped altogether* and execution 
+resumes following the indented block.
+
+Although ```for``` loops are often written using a ```range(start,finish)``` statement,
+you can use ```for``` with any kind of collection (a list, for example). Notice that the 
+```for``` loop does not include a conditional test of any kind (as you might expect from 
+C or C++): it just loops through collections of objects or iterators.
+
+## While We are Thinking About It
+
+A second kind of popular looping code in Python is the <code>while</code> loop. This 
+type of loop is very similar to loops available in C, C++ or Java. Let's look at an example.
+
+Suppose you have money in your bank account. If you like to eat out for lunch you might be 
+willing to spend all your money to do it. Your thinking might go like this:
+
+
+```
+As long as I still have money,
     Go out to eat.
-    Deduct the restaurant tab from my supply of money</pre>
-        <p>
-            By following these instructions you will just keep going out to eat until all your money is gone. You could
-            write a similar program in python like this:
-        </p>
-        <pre class="prettyprint lang-py">dinnercost = 15     # cost of dining out
+    Deduct the restaurant tab from my supply of money
+```
+
+By following these instructions you will just keep going out to eat until all your money 
+is gone. You could write a similar program in python like this:
+
+```python
+dinnercost = 15     # cost of dining out
 bankaccount = 150   # dollars
 while bankaccount > 0:
     print("Yumm.. I would love to eat out tonight!")
     bankaccount = bankaccount - dinnercost
-    print("Uh oh.. I only have ${0} left!".format(bankaccount))</pre>
-        <p>
-            Try this code on your own and play with it until you are sure you understand what is going on.
-        </p>
-       
+    print("Uh oh.. I only have ${0} left!".format(bankaccount))
+```
+
+Try this code on your own and play with it until you are sure you understand what is going on.
+      
