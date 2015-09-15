@@ -131,3 +131,9 @@ is extremely handy for transforming lists:
 ```
 
 Try this code on your own and play with it until you understand how it works.
+
+---
+### Questions
+
+
+---
