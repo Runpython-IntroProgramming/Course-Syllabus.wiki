@@ -172,8 +172,14 @@ Try this code on your own and play with it until you understand how it works.
    3. ```3 >= 4```
    4. ```not (3 < 4)```
 
+5. If ```a > b``` evaluates to ```True```, write an expression with `a` and `b` that will 
+   evaluate to ```False```.
 
+6. If ```a == b``` evaluates to ```False```, write an expression with `a` and `b` that will
+   evaluate to ```True```.
 
+7. If ```a > b and c == 3``` evaluates to ```True```, write an expression with `a`, `b` and 
+   `c` that must evaluate to ```False```.
 
 
 ---
