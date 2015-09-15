@@ -154,6 +154,26 @@ Try this code on your own and play with it until you understand how it works.
        print("no")
    ```
 
+3. What will the following code print?
+
+   ```python
+   a = 3
+   b = 55
+   if a == 3 or b == 4:
+       print("yes")
+   else:
+       print("no")
+   ```
+
+4. What do the following expressions evaluate to?
+
+   ```3 == 3```
+   ```3 != 3```
+   ```3 >= 4```
+   ```not (3 < 4)```
+
+
+
 
 
 ---
