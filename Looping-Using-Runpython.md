@@ -16,58 +16,64 @@ use it forever. This is where looping comes in.
 
 ## But First
 
-Do you remember the page on <a href="/programming/assignment/conditionals">decision making</a>?
-            One thing that we glossed over is that a conditional statement actually evaluates to a single statement
-            of True or False. In fact, True and False are built in Python objects that you can use any time you want
-            a decision to be made 100% of the time. You can see this equivalence by playing with conditionals in 
-            the console:
-        </p>
-        <pre class="prettyprint lang-py">>>> print(1==1)
+Do you remember the page on [decision making](./Conditionals-Using-Runpython)?
+One thing that we glossed over is that a conditional statement actually evaluates 
+to a single statement of True or False. In fact, True and False are built in Python 
+objects that you can use any time you want a decision to be made 100% of the time. 
+You can see this equivalence by playing with conditionals in 
+[Runpython Console](http://runpython.com/brythonconsole):
+
+```python
+>>> print(1==1)
 True
 >>> print(1==0)
-False</pre>
-        <p>
-            This may come in handy below!
-        </p>
-        <h3>Shampoo, Rinse, Repeat</h3>
-        <p>
-            There are two common ways of repeating a piece of Python code over and over again. First up is the 
-            <code>for</code> statement. If you have written programs before using a language like C or Java, you might
-            know what to expect with the <code>for</code> statement. Then again, you might not! 
-        </p>
-        <p>
-            Suppose you want to come up with a method for calculating and printing the first ten perfect squares. That
-            would be easy to do with a list comprehension:
-        </p>
-        <pre class="prettyprint lang-py">>>> print([x**2 for x in range(2,12)])
-[4, 9, 16, 25, 36, 49, 64, 81, 100, 121]</pre>
-        <p>
-            But suppose the repeating statement needed to be more complicated. What if it couldn't easily be expressed
-            as a single statement, the way a list comprehension wants to see it? We could <em>describe</em> the 
-            calculation like this:
-        </p>
-        <pre>for each number n between 2 and 11
-    print n squared</pre>
-        <p>
-            That is almost exactly the way Python would like to have you do it:
-        </p>
-        <pre class="prettyprint lang-py">for i in range(2,12):
-    print(i**2)</pre>
-        <p>
-            This code is similar to the <code>if</code> statement that you read about in the last lesson. Let's
-            break it down. <code>range(2,12)</code> returns an <em>iterator</em> for generating a sequence of 
-            integers: 2,3,4,5,6,7,8,9,10,11.
-            <code>for i in</code> sets i equal to each of the numbers from the iterator, one after the other. Each time
-            i is set to a new value from the iterator, Python executes all of the instructions in the indented block
-            of code that follows. Once those instructions are finished, i is set to the next value from the iterator.
-            When all of the values in the iterator have been used, the indented block is skipped and Python continues
-            executing the code following the indented block.
-        </p>
-        <p>
-            And don't forget: if you need to indent a block of code, be sure the line above the block ends with
-            a colon!
-        </p>
-        <p>
+False
+```
+
+This may come in handy below!
+
+##Shampoo, Rinse, Repeat
+
+There are two common ways of repeating a piece of Python code over and over again. First up is the 
+```for``` statement. If you have written programs before using a language like C or Java, you might
+know what to expect with the ```for``` statement. Then again, *you might not*! 
+
+Suppose you want to come up with a method for calculating and printing the first ten perfect 
+squares. That would be easy to do with a list comprehension:
+
+```python
+>>> print([x**2 for x in range(2,12)])
+[4, 9, 16, 25, 36, 49, 64, 81, 100, 121]
+```
+
+But suppose the repeating statement needed to be more complicated. What if it couldn't 
+easily be expressed as a single statement, the way a list comprehension wants to see it? 
+We could *describe* the calculation like this:
+
+  for each number n between 2 and 11
+      print n squared
+
+That is almost exactly the way Python would like to have you do it:
+
+```python
+for i in range(2,12):
+    print(i**2)
+```
+
+This code is similar to the ```if``` statement that you read about in the last 
+lesson. Let's break it down. ```range(2,12)``` returns an *iterator* for 
+generating a sequence of integers: 2,3,4,5,6,7,8,9,10,11.
+
+```for i in``` sets i equal to each of the numbers from the iterator, one after the 
+other. Each time i is set to a new value from the iterator, Python executes all of 
+the instructions in the indented block of code that follows. Once those instructions 
+are finished, i is set to the next value from the iterator. When all of the values 
+in the iterator have been used, the indented block is skipped and Python continues
+executing the code following the indented block.
+
+And don't forget: if you need to indent a block of code, be sure the line above the 
+block ends with a colon!
+
             You can put as many lines of Python in the indented section as you need.
         </p>
         <p>
