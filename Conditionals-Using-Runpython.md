@@ -167,10 +167,10 @@ Try this code on your own and play with it until you understand how it works.
 
 4. What do the following expressions evaluate to?
 
-   ```3 == 3```
-   ```3 != 3```
-   ```3 >= 4```
-   ```not (3 < 4)```
+   1. ```3 == 3```
+   2. ```3 != 3```
+   3. ```3 >= 4```
+   4. ```not (3 < 4)```
 
 
 
