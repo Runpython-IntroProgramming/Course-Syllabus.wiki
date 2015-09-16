@@ -165,4 +165,10 @@ Try this code on your own and play with it until you are sure you understand wha
            print(i, j)
    ```
 
+7. What do you expect the following program to print?
+
+   ```python
+   while 99 == 99:
+      print("hi")
+   ```
 ---
