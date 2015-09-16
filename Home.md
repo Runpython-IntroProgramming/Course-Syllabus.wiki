@@ -24,7 +24,7 @@ in the tutorials will be used as the basis for many of the tests in the course.
 * *LEVEL I*: [Birthday Problem](https://github.com/HHS-IntroProgramming/Birthday-quiz)
 * *Tutorial*: [Looping using Runpython](./Looping-Using-Runpython)
 * *LEVEL I*: [Multiplication Table](https://github.com/HHS-IntroProgramming/Multiplication-table)
-* *LEVEL II*: FizzBuzz
+* *LEVEL II*: [FizzBuzz](https://github.com/HHS-IntroProgramming/fizzbuzz)
 * *Tutorial*: More graphics: assets and looping.
 * *LEVEL I*: Billiards
 * *LEVEL II*: Gravity
