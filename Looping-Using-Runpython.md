@@ -117,3 +117,52 @@ while bankaccount > 0:
 
 Try this code on your own and play with it until you are sure you understand what is going on.
       
+---
+### Questions
+
+1. What do you expect the following program to print?
+
+   ```python
+   for i in range(5):
+       print(i)
+   ```
+
+2. What do you expect the following program to print?
+
+   ```python
+   for i in [10, 11, 12, 13]:
+       print(i)
+   ```
+
+3. What do you expect the following program to print?
+
+   ```python
+   for i in ['a', 'b', 'c', 'd']:
+       print(i)
+   ```
+4. What do you expect the following program to print?
+
+   ```python
+   for i in [1, 2, 3]:
+       for j in [4, 5]:
+           print(i, j)
+   ```
+
+5. What do you expect the following program to print?
+
+   ```python
+   b = -4
+   while b <= 0:
+       b += 1
+       print(b)
+   ```
+
+6. What do you expect the following program to print?
+
+   ```python
+   for i in [1, 2, 3]:
+       for j in range(i):
+           print(i, j)
+   ```
+
+---
