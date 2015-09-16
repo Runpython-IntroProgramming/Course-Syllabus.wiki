@@ -22,7 +22,7 @@ in the tutorials will be used as the basis for many of the tests in the course.
 * *LEVEL I*: [Plotting Sine and Cosine](https://github.com/HHS-IntroProgramming/Sine-Cosine)
 * *Tutorial*: [Conditionals using Runpython](./Conditionals-Using-Runpython)
 * *LEVEL I*: [Birthday "Quiz"](https://github.com/HHS-IntroProgramming/Birthday-quiz)
-* *Tutorial*: Looping using Runpython.
+* *Tutorial*: [Looping using Runpython](./Looping-Using-Runpython)
 * *LEVEL I*: Multiplication Table
 * *LEVEL II*: FizzBuzz
 * *Tutorial*: More graphics: assets and looping.
