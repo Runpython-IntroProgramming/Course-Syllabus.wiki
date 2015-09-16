@@ -168,7 +168,7 @@ Try this code on your own and play with it until you are sure you understand wha
 7. What do you expect the following program to print?
 
    ```python
-   while 99 == 99:
+   while 1 == 99:
       print("hi")
    ```
 ---
