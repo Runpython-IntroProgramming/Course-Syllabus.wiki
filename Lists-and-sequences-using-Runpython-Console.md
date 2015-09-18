@@ -199,4 +199,10 @@ print(mysum(3, 5.5))
 5. Write one line of Python code that computes the sum of all counting numbers between 1 and 1000,
    inclusive. *The answer should be 500500*.
 
+6. What do you think will be the output of the following code:
+
+   ```python
+   print(list(zip([1, 2, 3], [3, 2, 1])))
+   ```
+
 ---
