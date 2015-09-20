@@ -322,3 +322,7 @@ myapp.listenMouseEvent('click', mouseClick)
 
 myapp.run(step)
 ```
+
+## Play With It
+
+Feel free to play with the app and substitute other assets. Enjoy!
