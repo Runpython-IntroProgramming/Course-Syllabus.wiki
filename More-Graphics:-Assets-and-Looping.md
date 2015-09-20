@@ -178,3 +178,147 @@ to ```myapp.run(step)```.
 
 Now run it!
 
+## Handle User Input
+
+Computer games are *much* more fun if you get to control them in some way,
+so let's add mouse and keyboard controls. Insert the following function
+definitions after your ```step``` function, but before the is 
+created:
+
+```python
+# Handle the space key
+def spaceKey(event):
+    ball.go = not ball.go
+
+# Handle the "reverse" key
+def reverseKey(event):
+    reverse(ball)
+
+# Handle the mouse click
+def mouseClick(event):
+    ball.x = event.x
+    ball.y = event.y
+```
+
+These functions will be executed when the "space" and "reverse" keys are
+pressed, and when the mouse button is pressed. However, we need to tell
+the App about them in order for them to work. Insert the following code
+after the App is created, but before you call ```myapp.run```:
+
+```python
+# Set up event handlers for the app
+myapp.listenKeyEvent('keydown', 'space', spaceKey)
+myapp.listenKeyEvent('keydown', 'r', reverseKey)
+myapp.listenMouseEvent('click', mouseClick)
+```
+
+The ```listenKeyEvent``` method of the application will tell it
+to "listen" for buttons to be pressed (```'keydown'```), and which
+specific key to listen for (```'space'``` and ```'r'```) on the 
+keyboard. If the keys are pressed then the applicaiton will call
+the functions ```spaceKey``` and ```reverseKey```, respectively.
+Note: the functions you create to handle keypresses must accept an
+```event``` argument. 
+
+The ```listenMouseEvent``` method listens for the user to do 
+something with the mouse. In this case, we're only waiting for 
+the user to ```'click'``` the mouse button. In response, the
+application will call the ```mouseClick``` function that
+we created. 
+
+Note: you can call your mouse and keyboard event handler functions
+whatever you want.
+
+Run the program and experiment with **space**, **r** and mouse button.
+Do you understand how the program works?
+
+## Sounds
+
+For the last piece, we will add a couple of sounds to the game.
+Insert the following lines near where your other assets are created:
+
+```python
+# Sounds
+pew1_asset = SoundAsset("sounds/pew1.mp3")
+pew1 = Sound(pew1_asset)
+pop_asset = SoundAsset("sounds/reappear.mp3")
+pop = Sound(pop_asset)
+```
+
+Then add the line, ```pew1.play()```, inside the ```mouseClick``` function.
+Add the line ```pop.play()```, inside the ```reverse``` function.
+
+Your final program should look something like this:
+
+```python
+"""
+tutorial3.py
+by E. Dennison
+"""
+from ggame import App, RectangleAsset, ImageAsset, SoundAsset, Sprite, Sound
+from ggame import LineStyle, Color
+
+SCREEN_WIDTH = 640
+SCREEN_HEIGHT = 480
+
+green = Color(0x00ff00, 1)
+black = Color(0, 1)
+noline = LineStyle(0, black)
+bg_asset = RectangleAsset(SCREEN_WIDTH, SCREEN_HEIGHT, noline, green)
+bg = Sprite(bg_asset, (0,0))
+
+# Sounds
+pew1_asset = SoundAsset("sounds/pew1.mp3")
+pew1 = Sound(pew1_asset)
+pop_asset = SoundAsset("sounds/reappear.mp3")
+pop = Sound(pop_asset)
+# A ball! This is already in the ggame-tutorials repository
+ball_asset = ImageAsset("images/orb-150545_640.png")
+ball = Sprite(ball_asset, (0, 0))
+# Original image is too big. Scale it to 1/10 its original size
+ball.scale = 0.1
+ball.y = 200
+# custom attributes
+ball.dir = 1
+ball.go = True
+# Sounds
+pew1_asset = SoundAsset("sounds/pew1.mp3")
+pew1 = Sound(pew1_asset)
+pop_asset = SoundAsset("sounds/reappear.mp3")
+pop = Sound(pop_asset)
+
+
+def reverse(b):
+    b.dir *= -1
+    pop.play()
+
+# Set up function for handling screen refresh
+def step():
+    if ball.go:
+        ball.x += ball.dir
+        if ball.x + ball.width > SCREEN_WIDTH or ball.x < 0:
+            ball.x -= ball.dir
+            reverse(ball)
+
+# Handle the space key
+def spaceKey(event):
+    ball.go = not ball.go
+
+# Handle the "reverse" key
+def reverseKey(event):
+    reverse(ball)
+
+# Handle the mouse click
+def mouseClick(event):
+    ball.x = event.x
+    ball.y = event.y
+    pew1.play()
+
+myapp = App(SCREEN_WIDTH, SCREEN_HEIGHT)
+# Set up event handlers for the app
+myapp.listenKeyEvent('keydown', 'space', spaceKey)
+myapp.listenKeyEvent('keydown', 'r', reverseKey)
+myapp.listenMouseEvent('click', mouseClick)
+
+myapp.run(step)
+```
