@@ -172,5 +172,9 @@ is?
 Finally, if the function decides that the ball needs to change direction, 
 it calls the ```reverse``` function that we created earlier.
 
-Try the program!
+Before we can try the program, we have to tell ```myapp``` that our ```step```
+function exists. Change the last line of your program from ```myapp.run()```
+to ```myapp.run(step)```.
+
+Now run it!
 
