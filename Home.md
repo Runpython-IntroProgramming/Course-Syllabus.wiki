@@ -26,7 +26,7 @@ in the tutorials will be used as the basis for many of the tests in the course.
 * *LEVEL I*: [Multiplication Table](https://github.com/HHS-IntroProgramming/Multiplication-table)
 * *LEVEL II*: [FizzBuzz](https://github.com/HHS-IntroProgramming/fizzbuzz)
 * *Tutorial*: [More Graphics: Assets and Looping](./More-Graphics:-Assets-and-Looping).
-* *LEVEL I*: String Jumble
+* *LEVEL II*: [String Jumble](https://github.com/HHS-IntroProgramming/String-Jumble)
 * *LEVEL II*: [Character Distribution](https://github.com/HHS-IntroProgramming/Character-Distribution)
 * *LEVEL II*: [Cryptography](https://github.com/HHS-IntroProgramming/Cryptography)
 * *Tutorial*: Advanced graphics with classes.
