@@ -28,7 +28,7 @@ in the tutorials will be used as the basis for many of the tests in the course.
 * *Tutorial*: [More Graphics: Assets and Looping](./More-Graphics:-Assets-and-Looping).
 * *LEVEL I*: String Jumble
 * *LEVEL II*: [Character Distribution](https://github.com/HHS-IntroProgramming/Character-Distribution)
-* *LEVEL II*: Cryptography
+* *LEVEL II*: [Cryptography](https://github.com/HHS-IntroProgramming/Cryptography)
 * *Tutorial*: Advanced graphics with classes.
 * *LEVEL III*: Conway's Game of Life
 * *LEVEL III*: Platformer Game
