@@ -71,11 +71,28 @@ print(box2.volume())  # volume() is a method of the Box3D class
 print(box.h)          # you can access the members
 box.h = 99.0          # and you can change them
 print(box.volume())   # and it will change the box properties
+```
+
+This short program would produce the following output:
+
+```
+18
+36
+6
 297.0
 ```
 
+## Structure of a Class Definition
 
-The class definition begins with the class statement, the name of the class followed (in parentheses) by the name of a class it is based on. All of your classes should at least be based on the system object class. If you create a new class definition based on an older one, your new class inherits all of the methods and members of the original class. This is a powerful tool for extending existing code with new functionality.
+### `class`
+
+The class definition begins with the `class` statement, the name of the class followed 
+(in parentheses) by the name of a class (if any) that it is based on. If you create a 
+new class definition based on an older one, your new class *inherits* all of the 
+methods and members of the original class. This is a powerful tool for extending 
+existing code with new functionality.
+
+### `__init__` or *initialization* method
 
 All classes must define an initializer method called __init__ that Python will call to help set up your new objects. The initializer can have zero or more arguments that are used to define the behavior of the object. All methods for the class must also begin with a first argument called self. In your class definitions, self refers to the object that you are creating. By adding attributes to self in the __init__ function you can have information "stick" to the object you created. For example, the __init__ function of the Box3D class saves the width, height and depth to member variables w, l and h.
 
