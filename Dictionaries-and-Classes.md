@@ -1,7 +1,11 @@
-# Dictionaries
+Python has many features designed to simplify the job of organizing, storing and working with
+data. Two of these which are especially important are *dictionaries* and *classes*.
+
+## Dictionaries
 
 One thing that Python (and computers, generally) excels at is handling information. You have had some experience managing information using variables and lists, but there is much more that Python can help you with. One way of managing information is using the dictionary. Following is an example of defining and using a dictionary with the Python console:
 
+```python
 >>> ages = {'fred':9, 'bob':39, 'sally':19}
 >>> print(ages['fred'])  # now you can access the ages by name
 9
@@ -10,13 +14,19 @@ One thing that Python (and computers, generally) excels at is handling informati
 13
 >>> print(ages.get('zachary', 0))  # retrieve a key, but specify a default value in case the key isn't found.
 0
-You can loop through the keys in a dictionary using a for loop (sort of like looping through items in a list) and you can obtain a list of key/value pairs in a dictionary using the items method of the dictionary. Items in a dictionary are not sorted in any way and you can not depend on a for loop with a dictionary to return the keys in any order.
+```
 
-The keys used in the example above were strings. Dictionary keys can not be just anything. They have to be immutable. Immutable objects in Python are those which can not be changed after they are created. Strings, for example, are immutable. There are many methods on string objects, but none of them modify the string they are called with (they may return a new string, however). Other common immutable objects in Python are tuples and numbers.
+A dictionary is an object that lets you associate a *key* with some data (or *value*). Just 
+like a real (paper) dictionary associates words with their corresponding definitions. In 
+the example above the key is the person's name, and the value is their age.
+
+You can work with all the keys in a dictionary using a for loop (sort of like looping through items in a list) and you can obtain a list of key/value pairs in a dictionary using the items method of the dictionary. Items in a dictionary are not sorted in any way and you can not depend on a for loop with a dictionary to return the keys in any order.
+
+The keys used in the example above were strings. Dictionary keys can not be just anything. They have to be *immutable*. Immutable objects in Python are those which can not be changed after they are created. Strings, for example, are immutable. There are many methods on string objects, but none of them modify the string they are called with (they may return a new string, however). Other common immutable objects in Python are tuples and numbers (which makes these types of objects suitable as dictionary keys).
 
 The values stored in a dictionary can be any kind of object in Python. For example, you can store other objects (including dictionaries, if you are that crazy), classes and functions. There are very cool uses for this (and an example is given at the end of this tutorial).
 
-Arrays in Python
+##Arrays in Python
 
 If you are used to writing programs in another language (such as C/C++ or Java) you may be wondering how to do arrays the same way in Python. In practice, arrays are often used merely as a structure for collecting objects or values of some type (and in many languages, all the items must be the same type). In Python, there are many different types of collections and one of them is usually an appropriate substitute for a typical application of the C/C++/Java array. For example, tuples, lists or dictionaries can be used for many of the situations where an array is used in C/C++/Java.
 
