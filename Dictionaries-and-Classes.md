@@ -9,12 +9,11 @@ One thing that Python (and computers, generally) excels at is handling informati
 >>> ages = {'fred':9, 'bob':39, 'sally':19}
 >>> print(ages['fred'])  # now you can access the ages by name
 9
->>> ages['jeremy'] = 13  # and you can add new people 
-                         # and ages by just assigning them
+>>> # and you can add new people and ages by just assigning them
+>>> ages['jeremy'] = 13  
 >>> print(ages['jeremy'])
 13
->>> # retrieve a key, but specify 
->>> # a default value in case the 
+>>> # retrieve a key, but specify a default value in case the 
 >>> # the key isn't found
 >>> print(ages.get('zachary', 0))  
 0
