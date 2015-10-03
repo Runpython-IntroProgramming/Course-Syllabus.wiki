@@ -1,4 +1,4 @@
-Dictionaries
+# Dictionaries
 
 One thing that Python (and computers, generally) excels at is handling information. You have had some experience managing information using variables and lists, but there is much more that Python can help you with. One way of managing information is using the dictionary. Following is an example of defining and using a dictionary with the Python console:
 
