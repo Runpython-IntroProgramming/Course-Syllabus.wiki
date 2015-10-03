@@ -1,0 +1,58 @@
+Dictionaries
+
+One thing that Python (and computers, generally) excels at is handling information. You have had some experience managing information using variables and lists, but there is much more that Python can help you with. One way of managing information is using the dictionary. Following is an example of defining and using a dictionary with the Python console:
+
+>>> ages = {'fred':9, 'bob':39, 'sally':19}
+>>> print(ages['fred'])  # now you can access the ages by name
+9
+>>> ages['jeremy'] = 13  # and you can add new people and ages by just assigning them
+>>> print(ages['jeremy'])
+13
+>>> print(ages.get('zachary', 0))  # retrieve a key, but specify a default value in case the key isn't found.
+0
+You can loop through the keys in a dictionary using a for loop (sort of like looping through items in a list) and you can obtain a list of key/value pairs in a dictionary using the items method of the dictionary. Items in a dictionary are not sorted in any way and you can not depend on a for loop with a dictionary to return the keys in any order.
+
+The keys used in the example above were strings. Dictionary keys can not be just anything. They have to be immutable. Immutable objects in Python are those which can not be changed after they are created. Strings, for example, are immutable. There are many methods on string objects, but none of them modify the string they are called with (they may return a new string, however). Other common immutable objects in Python are tuples and numbers.
+
+The values stored in a dictionary can be any kind of object in Python. For example, you can store other objects (including dictionaries, if you are that crazy), classes and functions. There are very cool uses for this (and an example is given at the end of this tutorial).
+
+Arrays in Python
+
+If you are used to writing programs in another language (such as C/C++ or Java) you may be wondering how to do arrays the same way in Python. In practice, arrays are often used merely as a structure for collecting objects or values of some type (and in many languages, all the items must be the same type). In Python, there are many different types of collections and one of them is usually an appropriate substitute for a typical application of the C/C++/Java array. For example, tuples, lists or dictionaries can be used for many of the situations where an array is used in C/C++/Java.
+
+Having said that, there is an array type in Python that you can access by using the import array statement. Like a C/C++/Java array, it is restricted to a single type and is not as flexible as the "standard" Python collection types.
+
+Classes (or "object blueprints")
+
+Up to now you have been working with objects without even thinking about it. For example, if you create a list:
+
+>>> l = ['z','b','c']  # here is the list object: l
+>>> l.sort()        # use a method (sort) on the object (l)
+>>> print(l)        # get its value 
+['b', 'c', 'z']
+You can create your own types of objects. The name for a type of object is "class". A class is like a blueprint for creating an object. You can create many objects from one blueprint. Here is an example of a class that represents a 3 dimensional box:
+
+class Box3D(object):
+    def __init__(self, width, length, height):
+        self.w = width
+        self.l = length
+        self.h = height
+
+    def volume(self):
+        return self.w * self.l * self.h
+
+box = Box3D(1,3,6)    # create a box object using the Box3D class or "blueprint"
+box2 = Box3D(3,6,2)   # create another, different object using the same class
+print(box.volume())
+print(box2.volume())  # volume() is a method of the Box3D class
+print(box.h)  # you can access the members
+box.h = 99.0  # and you can change them
+print(box.volume())   # and it will change the box properties
+297.0
+The class definition begins with the class statement, the name of the class followed (in parentheses) by the name of a class it is based on. All of your classes should at least be based on the system object class. If you create a new class definition based on an older one, your new class inherits all of the methods and members of the original class. This is a powerful tool for extending existing code with new functionality.
+
+All classes must define an initializer method called __init__ that Python will call to help set up your new objects. The initializer can have zero or more arguments that are used to define the behavior of the object. All methods for the class must also begin with a first argument called self. In your class definitions, self refers to the object that you are creating. By adding attributes to self in the __init__ function you can have information "stick" to the object you created. For example, the __init__ function of the Box3D class saves the width, height and depth to member variables w, l and h.
+
+Notice that all of the methods that you define in a class must be indented, relative to the first class statement. Each method definition begins with the keyword def, followed by the method name and a list of parameters (beginning with self) that the method requires (inside parentheses). Finally, each def statement must end with a colon, and the code inside the method must be indented again.
+
+You can add additional methods to your classes. For example (above), the Box3D class includes a method for calculating the volume of the box.
