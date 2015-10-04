@@ -135,13 +135,13 @@ you *don't* supply the argument for the `self` parameter.
 ---
 ### Questions
 
-1. When specifying colors with numeric codes, red is 0xff000, green is 0x00ff00,
-   and blue is 0x0000ff. Write code to create a dictionary where 'red', 'green' 
+1. When specifying colors with numeric codes, red is `0xff000`, green is `0x00ff00`,
+   and blue is `0x0000ff`. Write code to create a dictionary where 'red', 'green' 
    and 'blue' are the keys and the codes above are the values.
 2. With your answer to (1), write a line of code that would retrieve the color code for
    green using your dictionary.
 3. With your answer to (1), write a line of code that would return the color code for
-   black (0x000000) when using a key that isn't in the dictionary.
+   black (`0x000000` or just `0`) when using a key that isn't in the dictionary.
 4. With your answer to (1), write a line of code that adds the color code for black
    to your dictionary.
 6. Write code for a class called `Circle` that creates a circle object using the 
