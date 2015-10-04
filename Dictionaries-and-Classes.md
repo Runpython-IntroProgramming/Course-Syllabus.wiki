@@ -92,10 +92,43 @@ new class definition based on an older one, your new class *inherits* all of the
 methods and members of the original class. This is a powerful tool for extending 
 existing code with new functionality.
 
-### `__init__` or *initialization* method
+### `__init__` or *Initialization* Method
 
-All classes must define an initializer method called __init__ that Python will call to help set up your new objects. The initializer can have zero or more arguments that are used to define the behavior of the object. All methods for the class must also begin with a first argument called self. In your class definitions, self refers to the object that you are creating. By adding attributes to self in the __init__ function you can have information "stick" to the object you created. For example, the __init__ function of the Box3D class saves the width, height and depth to member variables w, l and h.
+All classes must define an initializer method called `__init__` that Python will call 
+to help set up your new objects. The initializer can have zero or more arguments that 
+are used to define the behavior of the object. All methods for the class must also 
+include a first argument called `self`. In your class definitions, `self` refers to 
+the object that you are creating. By adding attributes to `self` in the `__init__` 
+function you can have information "stick" to the object you created. For example, the 
+`__init__` function of the `Box3D` class saves the width, height and depth to member 
+variables `w`, `l` and `h`.
 
-Notice that all of the methods that you define in a class must be indented, relative to the first class statement. Each method definition begins with the keyword def, followed by the method name and a list of parameters (beginning with self) that the method requires (inside parentheses). Finally, each def statement must end with a colon, and the code inside the method must be indented again.
+### Attributes
 
-You can add additional methods to your classes. For example (above), the Box3D class includes a method for calculating the volume of the box.
+Variables that you create beginning with `self` (e.g. `self.w`, etc.) are known as 
+object *attributes*. The attributes you create in the `__init__` method can be accessed
+from any other method of the class using the `self.<name>` syntax (e.g. `self.w`).
+
+As you can see from the example above, attributes may also be accessed from *outside*
+the class definition by using the name of the object (`box` and `box2` in the example
+above), period, then the name of the attribute (e.g. `box.h`). 
+
+### `def`: Object Methods
+
+You can add *methods* to your classes. For example (above), the `Box3D` class 
+includes a method for calculating the volume of the box. A method is similar
+to an ordinary Python *function*, with the exception that it is attached to the 
+object (and its data). In this way Python classes *encapsulate* all of the 
+information and functions required for a particular type of object.
+
+Notice that **all of the methods that you define in a class must be indented**, relative 
+to the first `class` statement. Each method definition begins with the keyword `def`, 
+followed by the method name and a list of parameters (beginning with `self`) that the 
+method requires (inside parentheses). Finally, each `def` statement must end with a 
+colon, and the code inside the method must be indented again.
+
+When you *call* methods of an object, you use the name of the object (e.g. `box`), a 
+period, then the name of the method with parentheses and (optionally) arguments
+(e.g. `box.volume()`). Notice that calling the `volume` method of the `Box3D` class
+you *don't* supply the argument for the `self` parameter. 
+
