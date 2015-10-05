@@ -3,7 +3,7 @@ Create a new file called `tutorial4.py` and paste the following code into it to 
 started:
 
 ```python
-from ggame import App, RectangleAsset, ImageAsset, Sprite, LineStyle, Color
+from ggame import App, RectangleAsset, ImageAsset, Sprite, LineStyle, Color, Frame
 
 SCREEN_WIDTH = 640
 SCREEN_HEIGHT = 480
@@ -83,3 +83,70 @@ myapp = SpaceGame(SCREEN_WIDTH, SCREEN_HEIGHT)
 ```
 
 Try running the program. You should see a black background that is 640x480 pixels.
+
+## Create a New Sprite Class
+
+Just above your SpaceGame class definition, paste this new code:
+
+```python
+class SpaceShip(Sprite):
+    """
+    Animated space ship
+    """
+    asset = ImageAsset("images/four_spaceship_by_albertov_with_thrust.png", 
+        Frame(227,0,292-227,125), 4, 'vertical')
+
+    def __init__(self, position):
+        super().__init__(SpaceShip.asset, position)
+```
+
+Run your program. It should not do anything different from before. Creating a 
+new Sprite *class* does not actually create any sprites. All it does is create
+a *blueprint* for making sprites.
+
+Add a single SpaceShip sprite by adding the following line to the end of
+the SpaceGame `__init__` method:
+
+```python
+SpaceShip((100,100))
+```
+
+Now run your code. Cool. Try adding a few more SpaceShip instances:
+
+```python
+SpaceShip((150,150))
+SpaceShip((200,50))
+```
+It looks like you are building a fleet!
+
+The code we added is very simple, but there is one line that needs some
+explanation:
+
+```python
+    asset = ImageAsset("images/four_spaceship_by_albertov_with_thrust.png", 
+        Frame(227,0,292-227,125), 4, 'vertical')
+```
+
+The `asset` variable is created *within the class*, but outside of any methods.
+This makes it a *class* attribute that will be available to all *instances* of 
+the class. We used this to call the parent Sprite class `__init__` method using
+the syntax: `SpaceShip.asset`. This approach allows us to create as many 
+instances of the SpaceShip as we want, but without creating multiple
+assets. There is **one** object representing the spaceship image, but **multiple**
+objects representing the sprites.
+
+This call to create an `ImageAsset` has more arguments than we used in the 
+previous tutorial. Here's what they are about:
+
+* The `Frame(227,0,292-227,125)` argument specifies a rectangular section *within*
+  the image file. If you look at the image file in Github you will notice that 
+  it actually consists of *sixteen* different spacecraft images, some with rocket
+  thrust and some without. The frame arguments refer to the horizontal and vertical
+  location of the upper left hand corner of the sub-image we want, followed
+  by the width and height of it.
+* The `4` argument means that the asset will actually include **four** sub-images
+  of the same size as the first, and...
+* The `'vertical'` argument means that those four images are arranged vertically
+  in the image file.
+
+All of this additional information means that this asset is ready to **animate**!
