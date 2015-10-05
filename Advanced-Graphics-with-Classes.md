@@ -154,3 +154,53 @@ It consists of a single spaceship without thrust, and three spaceship images
 that include a blast of thrust. By selecting which of these *frames* we want
 to show at any given time, we can give the appearance of motion within the 
 sprite itself.
+
+## Animate with Step!
+
+First, let's add some attributes to the SpaceShip class. Add the following lines 
+at the end of the `__init__` method:
+
+```python
+        self.vx = 1
+        self.vy = 1
+        self.vr = 0.01
+        self.thrust = 0
+```
+
+These will set an initial horizontal, vertical and rotational velocity. We also
+initialize a thrust attribute to zero (more on this later).
+
+Then, add a `step` method to the SpaceShip class. This should appear
+after the `__init__` method (but leave a space between them):
+
+```python
+    def step(self):
+        self.x += self.vx
+        self.y += self.vy
+        self.rotation += self.vr
+```
+
+This will just add the velocities to the sprite's position attributes, 
+`x`, `y`, and `rotation`. These are built-in attributes of the Sprite class
+that were automatically *inherited* by the SpaceShip class.
+
+Unfortunately, just adding a `step` method to a sprite class does not mean
+that it will be called. So we have to add a `step` method to the application
+itself. Add the following code below the `__init__` method of the SpaceGame
+class (but leave a space between them):
+
+```python
+    def step(self):
+        for ship in self.getSpritesbyClass(SpaceShip):
+            ship.step()
+```
+
+You are **expected** to add a `step` method to your own versions of the 
+standard App class. This `step` method **is** automatically called with 
+every video frame update in the game.
+
+This method body uses a `for` loop to access every *instance* of the 
+SpaceShip class, then calls its `step` method (`ship.step()`). Since
+the SpaceGame `step` function is called with every video frame update,
+this means that every SpaceShip `step` function will also be called
+with every video frame update.
