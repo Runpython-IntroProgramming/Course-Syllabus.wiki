@@ -30,7 +30,7 @@ in the tutorials will be used as the basis for many of the tests in the course.
 * *LEVEL II*: [Character Distribution](https://github.com/HHS-IntroProgramming/Character-Distribution)
 * *LEVEL II*: [Cryptography](https://github.com/HHS-IntroProgramming/Cryptography)
 * *Tutorial*: [Dictionaries and Classes](./Dictionaries-and-Classes).
-* *Tutorial*: Advanced graphics with classes.
+* *Tutorial*: [Advanced Graphics with Classes](./Advanced-Graphics-with-Classes).
 * *LEVEL III*: [Conway's Game of Life](https://github.com/HHS-IntroProgramming/Conway-Life)
 * *LEVEL III*: Platformer Game
 * *LEVEL III*: Space Shooter
