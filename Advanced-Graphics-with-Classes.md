@@ -150,3 +150,7 @@ previous tutorial. Here's what they are about:
   in the image file.
 
 All of this additional information means that this asset is ready to **animate**!
+It consists of a single spaceship without thrust, and three spaceship images
+that include a blast of thrust. By selecting which of these *frames* we want
+to show at any given time, we can give the appearance of motion within the 
+sprite itself.
