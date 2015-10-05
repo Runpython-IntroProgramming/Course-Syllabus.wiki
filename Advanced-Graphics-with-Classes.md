@@ -280,8 +280,23 @@ SpaceShip `__init__` method:
 
 Run your program again and revel in its awesomeness!
 
-The final tutorial program is listed at the very end of this tutorial.
+Find more information about the Sprite and App classes by examining
+the detailed [ggame documentation](http://brythonserver.github.io/ggame/).
 
+---
+###Questions
+
+1. Extend the tutorial to use the `'left arrow'` and `'right arrow'` keys
+   to rotate the ships left and right.
+2. Extend the tutorial to use the AWSD keys to control the ship motion.
+3. ADVANCED: Extend the tutorial to create a `Blast` sprite that uses 
+   the `blast.png` 
+   image included in the `/images` folder. Use the `'enter'` key to 
+   create Blast sprites on the screen at random locations (or "fire"
+   them from the spaceship sprites).
+4. ADVANCED: Extend the tutorial to animate the `Blast` sprite.
+
+### Complete Source for the Tutorial
 
 ```python
 """
