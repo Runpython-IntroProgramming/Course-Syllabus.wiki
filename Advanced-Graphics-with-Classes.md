@@ -18,3 +18,15 @@ bg = Sprite(bg_asset, (0,0))
 myapp = App(SCREEN_WIDTH, SCREEN_HEIGHT)
 myapp.run()
 ```
+
+This snippet *should* look familiar, as it is a "cut down" version of the 
+last tutorial that you worked on (`tutorial3.py`). Notice that we have 
+removed the `step` function entirely. In this tutorial, we will add the `step`
+function back, but in an entirely different way!
+
+## Create a New App Class
+
+For the first part of this tutorial, we would like to customize the behavior
+of the standard `App` class by creating an entirely **new** application class
+called `MyApp` that inherits its basic behavior from the standard `App` class.
+
