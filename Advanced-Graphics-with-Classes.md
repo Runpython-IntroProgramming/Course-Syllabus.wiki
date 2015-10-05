@@ -164,11 +164,9 @@ at the end of the `__init__` method:
         self.vx = 1
         self.vy = 1
         self.vr = 0.01
-        self.thrust = 0
 ```
 
-These will set an initial horizontal, vertical and rotational velocity. We also
-initialize a thrust attribute to zero (more on this later).
+These will set an initial horizontal, vertical and rotational velocity. 
 
 Then, add a `step` method to the SpaceShip class. This should appear
 after the `__init__` method (but leave a space between them):
@@ -204,3 +202,62 @@ SpaceShip class, then calls its `step` method (`ship.step()`). Since
 the SpaceGame `step` function is called with every video frame update,
 this means that every SpaceShip `step` function will also be called
 with every video frame update.
+
+### Changing the Sprite Image
+
+Now to the animation details. We want the thrust images to animate when
+the user presses the space key. So here are the things we have to do:
+
+* Listen for when the space button is pressed *down*.
+* Listen for when the space button is *released*.
+* Use the `step` method to change the sprite image, depending
+  on whether the space is down or released.
+
+First, let's add code for managing the *state* of the thrusting,
+and listen for the appropriate keys. Add the following to the 
+end of the SpaceShip `__init__` method:
+
+```python
+        self.thrust = 0
+        self.thrustframe = 1
+        SpaceGame.listenKeyEvent("keydown", "space", self.thrustOn)
+        SpaceGame.listenKeyEvent("keyup", "space", self.thrustOff)
+```
+
+Then add the `thrustOn` and `thrustOff` methods to the SpaceShip class.
+Add the following immediately after the SpaceShip `step` method:
+
+```python
+    def thrustOn(self, event):
+        self.thrust = 1
+        
+    def thrustOff(self, event):
+        self.thrust = 0
+```
+
+These simple functions will keep track of whether the space key is down
+(thrust is 1) or up (thrust is 0).
+
+Finally, add the following to the end of the SpaceShip `step` method:
+
+```python
+        if self.thrust == 1:
+            self.setImage(self.thrustframe)
+            self.thrustframe += 1
+            if self.thrustframe == 4:
+                self.thrustframe = 1
+        else:
+            self.setImage(0)
+```
+
+If `self.thrust` is set to 1, it means the space button is depressed and
+the sprite image is set to whatever `self.thrustframe` is (remember
+we initialized it to 1 in the class `__init__` method). Image number 0
+is the first image, 1 is the second, and so on. The next three lines
+*increment* the thrustframe attribute, checking to see if it has gone
+beyond the end of our list of images (there are only three of them)
+and setting it back to 1 if necessary.
+
+Finally, if `self.thrust` is set to 0, it means the space button is
+released, and we should just display the thrustless spaceship image, 
+which is done with `self.setImage(0)`.
