@@ -32,7 +32,7 @@ in the tutorials will be used as the basis for many of the tests in the course.
 * *Tutorial*: [Dictionaries and Classes](./Dictionaries-and-Classes).
 * *Tutorial*: [Advanced Graphics with Classes](./Advanced-Graphics-with-Classes).
 * *LEVEL III*: [Conway's Game of Life](https://github.com/HHS-IntroProgramming/Conway-Life)
-* *LEVEL III*: Platformer Game
+* *LEVEL III*: [Platformer Game](https://github.com/HHS-IntroProgramming/Platformer)
 * *LEVEL III*: Space Shooter
 * *FINAL PROJECT*: What would you like to do?
 
