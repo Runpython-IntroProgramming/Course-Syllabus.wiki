@@ -31,8 +31,8 @@ in the tutorials will be used as the basis for many of the tests in the course.
 * *LEVEL II*: [Cryptography](https://github.com/HHS-IntroProgramming/Cryptography)
 * *Tutorial*: [Dictionaries and Classes](./Dictionaries-and-Classes).
 * *Tutorial*: [Advanced Graphics with Classes](./Advanced-Graphics-with-Classes).
-* *LEVEL III*: [Conway's Game of Life](https://github.com/HHS-IntroProgramming/Conway-Life)
-* *LEVEL III*: [Platformer Game](https://github.com/HHS-IntroProgramming/Platformer)
-* *LEVEL III*: Space Shooter
+* *LEVEL III*: [Conway's Game of Life](https://github.com/HHS-IntroProgramming/Conway-Life).
+* *LEVEL III*: [Platformer Game](https://github.com/HHS-IntroProgramming/Platformer).
+* *LEVEL III*: [Space Shooter](https://github.com/HHS-IntroProgramming/Spacewar).
 * *FINAL PROJECT*: What would you like to do?
 
