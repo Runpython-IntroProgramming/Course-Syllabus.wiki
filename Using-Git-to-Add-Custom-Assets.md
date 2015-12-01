@@ -36,4 +36,32 @@ credentials. You will use this service to create a virtual computer that has a c
 4. Use the "File/Upload local files..." menu to upload your asset files (i.e. images, jpg, png, etc.).
    Make sure you have placed them in the correct folder! Don't continue with the next step until all
    of your assets have been uploaded to the correct location.
-5. 
+5. Type: 
+  
+   ```git status```
+
+   This should show a list of the new files, in red.
+6. Type:
+
+   ```git add .```
+
+   This will allow **all** of the new files in the local (cloud 9) version of the repository to be tracked 
+   by git. If you want
+   to add only *specific* files, then you may use the file name in place of the period in the command.
+7. Type:
+
+   ```git commit -m "Added asset files"```
+
+   This will permanently add the new files to your repository, with a comment describing the files ("Added
+   asset files" -- you can insert any comment you want here).
+8. Type:
+
+   ```git push```
+
+   You will be asked to supply your github username and password. Git will "push" your changes up to the 
+   Github repository.
+
+**Important**: If you return to make additional insertions to your Github repository, you will **not**
+need to repeat step #1. Instead, when you return to Github you will see your existing "workspace" and may
+return to it, exactly where you left off before. Do not omit step #3 when adding new assets! This ensures
+that the cloud 9 version of your files is synchronized with Github before you add anything.
