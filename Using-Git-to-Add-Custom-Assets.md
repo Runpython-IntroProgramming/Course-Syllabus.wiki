@@ -31,5 +31,9 @@ credentials. You will use this service to create a virtual computer that has a c
    window and type:
 
    ```git pull```
+
+   This will synchronize the local (cloud 9) version of your repository with Github.
 4. Use the "File/Upload local files..." menu to upload your asset files (i.e. images, jpg, png, etc.).
-5. When 
+   Make sure you have placed them in the correct folder! Don't continue with the next step until all
+   of your assets have been uploaded to the correct location.
+5. 
