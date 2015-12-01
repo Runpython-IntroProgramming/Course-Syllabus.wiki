@@ -62,6 +62,6 @@ credentials. You will use this service to create a virtual computer that has a c
    Github repository.
 
 **Important**: If you return to make additional insertions to your Github repository, you will **not**
-need to repeat step #1. Instead, when you return to Github you will see your existing "workspace" and may
+need to repeat step #1. Instead, when you return to Cloud 9 you will see your existing "workspace" and may
 return to it, exactly where you left off before. Do not omit step #3 when adding new assets! This ensures
-that the cloud 9 version of your files is synchronized with Github before you add anything.
+that the Cloud 9 version of your files is synchronized with Github before you add anything.
