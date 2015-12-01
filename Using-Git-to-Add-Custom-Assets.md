@@ -29,6 +29,7 @@ credentials. You will use this service to create a virtual computer that has a c
    the files and directories (plus some extras) from your Github repository showing up on the left.
 3. At the bottom of the screen there is terminal window under a tab called "bash - ...". Click in the 
    window and type:
-   > git pull
+
+   ```git pull```
 4. Use the "File/Upload local files..." menu to upload your asset files (i.e. images, jpg, png, etc.).
 5. When 
