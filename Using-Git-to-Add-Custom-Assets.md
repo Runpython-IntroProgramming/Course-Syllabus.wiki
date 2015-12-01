@@ -25,4 +25,4 @@ credentials. You will use this service to create a virtual computer that has a c
 
 1. Once logged in to Cloud 9, click on **repositories** in the left-hand pane. This will bring up a list
    of your Github repositories. Find the one you want to work with and click its "Clone to edit" button.
-2. 
+2. After a short pause, you should see the online editing environment 
