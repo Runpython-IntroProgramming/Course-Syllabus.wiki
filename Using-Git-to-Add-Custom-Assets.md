@@ -96,7 +96,7 @@ synchronize with Github and add your own assets to the repository.
 
    ```git push```
 
-   You will be asked to supply your Github username and password. Git will "push" your changes up to the 
+   You may be asked to supply your Github username and password. Git will "push" your changes up to the 
    Github repository.
 
 **Important**: If you return to make additional insertions to your Github repository, you will 
