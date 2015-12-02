@@ -103,3 +103,14 @@ synchronize with Github and add your own assets to the repository.
 need to repeat this process, starting with step #1. If you are using Cloud 9, you will not need to 
 clone the repository again; your repository should appear as an available "workspace" that you can
 reactivate at will.
+
+## Editing Your Assets
+
+If you want to crop, resize or otherwise modify your image assets, use an application like Photoshop to 
+do so. If you are working in a strictly browser-based environment (i.e. Chromebook) then there are 
+Chromebook or online friendly image editors, such as [Pixlr](https://pixlr.com/).
+
+If you are using Cloud 9 to update your image assets, note that Cloud 9 includes **rudimentary** image
+editing software in the workspace. If you open an image in the workspace, you will be able to easily identify
+the size of your image and the pixel coordinates of any position in the image. This is useful when, for example,
+trying to locate the size and position of a single sprite image in a larger "sprite sheet".
