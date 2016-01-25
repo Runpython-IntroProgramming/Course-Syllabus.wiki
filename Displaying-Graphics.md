@@ -12,9 +12,8 @@ Visit [empty-app](https://github.com/BrythonServer/empty-app), then click the ``
 button in the upper right corner of the page. This will create your own version of the 
 Brython Server ```empty-app``` repository to experiment with.
 
-Now in **your** version of ```empty-app```, notice the link that looks like: ```empty-app / +```.
-
-Click on the ```+``` link to create a new file in your ```empty-app``` repository. Name it
+Now in **your** version of ```empty-app```, press the **New File** button
+to create a new file in your ```empty-app``` repository. Name it
 ```tutorial1.py``` and give it some initial contents like this:
 
 ```python
