@@ -1,6 +1,14 @@
 As you begin working on a final project, you may want to add asset files (images, sounds, etc.) that 
-are not included in the default final project repository. Unfortunately, Github does not have an 
-online feature for uploading or creating files in a repository that aren't simply text files. 
+are not included in the default final project repository. Fortunately, Github has an 
+online feature (the "Upload files" button) for uploading or creating files in a repository that 
+aren't simply text files. 
+
+If you want to introduce resources to your Git repository *the old way*, then use the following guide.
+But seriously... use **Upload files** instead.
+
+
+***
+## Adding Files to a Github Repository the Hard Way
 
 There are several steps in the process:
 
