@@ -62,10 +62,10 @@ Your work in this course consists of completing a series of programming challeng
 
 ### Formal Assessment
 
-The depth of your learning will be assessed through a series of approximately eight "off line" written tests. Tests may be taken at any time, but your first quarter grade will be based on the assumption that you will take four tests by the end of the quarter. Your semester grade will be based on your performance on all eight tests.
+The depth of your learning will be assessed through a series of approximately eight "off line" written tests. Tests may be taken at any time, but your first quarter grade will be based on the assumption that you will take four tests by the end of the quarter. Your semester grade will be based on your performance on all tests from both quarters.
 
 The questions in the tests will be based on review and practice questions that you will find in the programming tutorials for the course.
-Tests may be retaken for full credit. Tests may be taken during the X-Period on Thursday.
+Tests may be retaken for full credit for up to three weeks after the original. Tests and retests are usually taken during the X-Period on Thursday.
 
 ### Grades
 
