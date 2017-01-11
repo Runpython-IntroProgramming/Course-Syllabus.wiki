@@ -25,7 +25,7 @@ myapp.run()
 Commit the changes, then copy the contents of your browser's URL window (it should look
 something like ```https://github.com/yourusername/empty-app/blob/master/tutorial1.py```).
 
-Switch to [Runpython.com(http://runpython.com), ```LOGIN``` with Github (if you haven't 
+Switch to [Runpython.com](http://runpython.com), ```LOGIN``` with Github (if you haven't 
 already), then paste the URL into the window at the top, 
 LOAD it, then ```>``` it.
 
