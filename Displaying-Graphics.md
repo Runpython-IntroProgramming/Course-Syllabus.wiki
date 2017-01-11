@@ -27,7 +27,7 @@ something like ```https://github.com/yourusername/empty-app/blob/master/tutorial
 
 Switch to [Runpython.com](http://runpython.com), ```LOGIN``` with Github (if you haven't 
 already), then paste the URL into the window at the top, 
-LOAD it, then ```>``` it.
+```LOAD``` it, then ```>``` it.
 
 If this is the first time you have run a graphical program from runpython.com, then your browser
 should display a warning and refuse to open a new window. Click the popup warning and set your
