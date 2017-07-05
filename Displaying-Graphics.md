@@ -1,8 +1,7 @@
 Python doesn't include any *native* capability to display or manipulate graphics, or react
 to user input via keyboard or mouse in a "real time" manner. Instead, Python supports the 
 ability to ```import``` external Python code that makes this possible. For this course, we 
-will use a graphics library called ```ggame``` that is available from the [Github ggame]
-(https://github.com/BrythonServer/ggame) repository.
+will use a graphics library called ```ggame``` that is available from the [Github ggame](https://github.com/BrythonServer/ggame) repository.
 
 In this tutorial, we will show you how to use ```ggame``` to write your own graphical programs.
 
