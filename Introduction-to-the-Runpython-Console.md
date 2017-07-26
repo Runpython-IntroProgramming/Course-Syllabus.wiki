@@ -1,6 +1,6 @@
 The Python console gives you direct, interactive access to the Python language. The console is a great place to test out short snippets of Python code, or investigate the behavior of built-in Python behavior without actually creating full programs. We will use the console to introduce some basic Python concepts. 
 
-To open the console, visit the [runpython console](http://runpython.com/brythonconsole).
+To open the console, visit the [runpython console](https://runpython.org/brythonconsole).
 
 There will be a (relatively) short pause while the Python system loads, then:
 
