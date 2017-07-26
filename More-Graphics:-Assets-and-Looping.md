@@ -10,14 +10,13 @@ This tutorial will show you how to add the following features to your
 ## Fork the Tutorial Repository
 
 Visit the [ggame-tutorials repository](https://github.com/HHS-IntroProgramming/ggame-tutorials) 
-and fork a copy to your own Github account (just like you did for the last graphics tutorial).
-Note that this repository is different from the one you forked earlier because it contains
-a number of *assets* that we will use for the final ggame tutorials.
+and fork a copy to your own Github account.
+This repository consists only of *assets* that we will use for the final ggame tutorials.
 
 After forking, add a new Python source file (press the ```+``` link for your new
 repository) and name it ```tutorial3.py```. You can insert a comment at the top of the file
 with your name and the name of the file then commit it. Copy the URL for the file and load it
-up in [runpython](http://runpython.com).
+up in [Runpython](https://runpython.org).
 
 Now start by pasting in some "boilerplate" code for out tutorial. This should look familiar:
 
@@ -29,7 +28,7 @@ myapp = App()
 myapp.run()
 ```
 
-If you test your program now it should open a new, blank tab in your browser, but that's 
+If you test your program now it should open a blank window in your editor tab, but that's 
 about all.
 
 ## Fixed Graphics Area
@@ -64,10 +63,10 @@ myapp = App(SCREEN_WIDTH, SCREEN_HEIGHT)
 ```
 
 instead. The width and height values are *optional* arguments to the ```App``` 
-creation function. Without them, ```App``` will use most of the available tab size.
+creation function. Without them, ```App``` will use most of the available window size.
 
 Commit, then run your app to see the difference. You should be seeing a 640x480 pixel
-green rectangle in the upper left corner of the browser.
+green rectangle in the upper left corner of the graphics view.
 
 ### BIG IDEA
 
