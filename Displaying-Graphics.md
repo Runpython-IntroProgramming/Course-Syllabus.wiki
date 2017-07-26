@@ -10,7 +10,7 @@ In this tutorial, we will show you how to use ```ggame``` to write your own grap
 In Github (where you are reading this now), click the + in the upper-right corner of the page and
 select "new repository". You can name the repository whatever you want, but I recommend "tutorials"
 or something similar. Check the box for "Initialize this repository with a README". Press the 
-green "Create Repository" button.
+green **Create Repository** button.
 
 Now press the **New File** button to create a new file in your tutorials repository. Name it
 ```tutorial1.py``` and give it some initial contents like this:
