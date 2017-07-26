@@ -67,5 +67,5 @@ that makes the most sense to you, or which leads to the most readable code.
 2. Can you change the program to generate both a blue and red series of circles
    along different lines?
 
-If you understand this program, you may be ready to attempt the [Sine and Cosine]
-(https://github.com/HHS-IntroProgramming/Sine-Cosine) challenge.
+If you understand this program, you may be ready to attempt the 
+[Sine and Cosine](https://github.com/HHS-IntroProgramming/Sine-Cosine) challenge.
