@@ -9,7 +9,7 @@ to *repeat* that process, then you have to type the statements in all over again
 A Python *program* is just a *saved* sequence of Python statements that you can execute over and
 over again. 
 
-Visit [Runpython](http://runpython.com). You will see two large panes. The 
+Visit [Runpython](https://runpython.org/). You will see two large panes. The 
 left-hand pane is a place where you can type Python statements. The right-hand pane is where
 Python will show you the results. Click on the line of code that is already in the left-hand
 pane and delete it so you have an empty window to work with.
@@ -39,7 +39,7 @@ on the next line. In fact, it doesn't do anything at all!
 You can enter all the Python commands you want in the left-hand pane, but Python won't even *look*
 at them until you press the ```>``` button at the top of the screen to run the program.
 
-Press the ```>``` button!
+Press the ```GO!``` button!
 
 Uh oh.. did nothing happen *again*?
 
@@ -194,7 +194,7 @@ s2 = "In 5 years you will be {0} years old."
 print(s1.format(age))
 print(s2.format(age + 5))
 ```
-Try this out in runpython. Why doesn't it work? What would you change to fix it?
+Try this out in Runpython. Why doesn't it work? What would you change to fix it?
 
 ---
 
@@ -242,8 +242,8 @@ and ```test.py```. Click on ```test.py```.
 it again, if you wish. Click on the **URL**, highlight it, then copy it using command-c or 
 ctrl-c.
 
-11. Return to [Runpython](http://runpython.com). Press the ```LOGIN``` button and give Github 
-permission to work with Runpython.com. Now when you return to Runpython.com, you should see
+11. Return to [Runpython](https://runpython.org/). Press the ```LOGIN``` button and give Github 
+permission to work with runpython.org. Now when you return to runpython.org, you should see
 a ```COMMIT``` button at the top of the screen.
 
 12. Paste your Github file URL into the edit window at the upper left of the page and press 
