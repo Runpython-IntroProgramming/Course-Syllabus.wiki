@@ -1,4 +1,4 @@
-For this tutorial you should use the [runpython console](http://runpython.com/brythonconsole).
+For this tutorial you should use the [runpython console](https://runpython.org/brythonconsole).
 
 ## Collections
 
