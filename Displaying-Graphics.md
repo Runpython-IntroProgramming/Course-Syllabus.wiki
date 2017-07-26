@@ -35,7 +35,10 @@ This should create a simple, blank window within your runpython tab.
 The first line, ```from ggame import App```, tells Python to run an external Python module 
 called ```ggame``` and bring the resulting ```App``` name in to our *name space*. In other words,
 the external module called ```ggame``` defines a new type of Python object called ```App``` and 
-this line of code imports it and allows us to use it.
+this line of code imports it and allows us to use it. Note that ```ggame``` is **not** available
+in the official Python distributions that you would use directly on a Windows or Mac computer.
+```ggame``` is a graphics module that is tightly integrated with the runpython.org environment
+and is only available on runpython.org.
 
 The second line, ```myapp = App()```, runs the imported ```App()``` function to create a  new
 ```App``` object in the computer's memory. The object is assigned to the ```myapp``` name. Note
@@ -51,7 +54,7 @@ doing anything until you execute its ```run()``` method.
 
 ## Fill With Graphics
 
-Modify your program (tutorial1.py) to look like the following (make changes in runpython.com, then
+Modify your program (tutorial1.py) to look like the following (make changes in runpython.org, then
 press ```COMMIT``` to save them):
 
 ```python
