@@ -1,18 +1,18 @@
 Python doesn't include any *native* capability to display or manipulate graphics, or react
 to user input via keyboard or mouse in a "real time" manner. Instead, Python supports the 
 ability to ```import``` external Python code that makes this possible. For this course, we 
-will use a graphics library called ```ggame``` that is available from the [Github ggame](https://github.com/BrythonServer/ggame) repository.
+will use a graphics library called ```ggame``` that is provided by the [Github ggame](https://github.com/BrythonServer/ggame) repository.
 
 In this tutorial, we will show you how to use ```ggame``` to write your own graphical programs.
 
-## Create Your Own ```empty-app```
+## Create Your Own Repository
 
-Visit [empty-app](https://github.com/BrythonServer/empty-app), then click the ```Fork```
-button in the upper right corner of the page. This will create your own version of the 
-Brython Server ```empty-app``` repository to experiment with.
+In Github (where you are reading this now), click the + in the upper-right corner of the page and
+select "new repository". You can name the repository whatever you want, but I recommend "tutorials"
+or something similar. Check the box for "Initialize this repository with a README". Press the 
+green "Create Repository" button.
 
-Now in **your** version of ```empty-app```, press the **New File** button
-to create a new file in your ```empty-app``` repository. Name it
+Now press the **New File** button to create a new file in your tutorials repository. Name it
 ```tutorial1.py``` and give it some initial contents like this:
 
 ```python
@@ -22,16 +22,13 @@ myapp.run()
 ```
 
 Commit the changes, then copy the contents of your browser's URL window (it should look
-something like ```https://github.com/yourusername/empty-app/blob/master/tutorial1.py```).
+something like ```https://github.com/yourusername/tutorials/blob/master/tutorial1.py```).
 
-Switch to [Runpython.com](http://runpython.com), ```LOGIN``` with Github (if you haven't 
+Switch to [runpython.org](https://runpython.org), ```LOGIN``` with Github (if you haven't 
 already), then paste the URL into the window at the top, 
-```LOAD``` it, then ```>``` it.
+```LOAD``` it, then ```GO!``` it.
 
-If this is the first time you have run a graphical program from runpython.com, then your browser
-should display a warning and refuse to open a new window. Click the popup warning and set your
-browser to **always** allow popups from runpython.com. Now go back to the runpython.com tab and 
-run it again. This should open a simple, blank window.
+This should create a simple, blank window within your runpython tab.
 
 ### What Does the Program Do?
 
