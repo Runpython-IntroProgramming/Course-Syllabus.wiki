@@ -75,7 +75,7 @@ make sure you understand *why*!
 
 1. Consider the following program:
 
-    ```python
+```python
 a = 1
 b = 2
 c = a + b
@@ -86,7 +86,7 @@ What (if anything) will be displayed in the right-hand pane?
 
 2. Consider the following program:
 
-    ```python
+```python
 product = x * y
 x = 15
 y = 10
@@ -168,7 +168,7 @@ make sure you understand *why*!
 
 1. Consider the following program:
 
-    ```python
+```python
 s = "{0}"
 print(s.format(1))
 ```
@@ -177,7 +177,7 @@ What (if anything) will be displayed in the right-hand pane?
 
 2. Consider the following program:
 
-    ```python
+```python
 s = "{0} and {1} and {0}"
 x = 15
 y = 10
@@ -187,7 +187,7 @@ What (if anything) will be displayed in the right-hand pane?
 
 3. Consider the following program:
 
-    ```python
+```python
 age = input("What is your age?")
 s1 = "You are {0} years old."
 s2 = "In 5 years you will be {0} years old."
@@ -227,7 +227,7 @@ use.
 7. If everything has gone well, you should now be in an editor for the file you created. You
 can enter something short for now, like:
 
-   ```python
+```python
 # test program by Joe Programmer
 ```
 
