@@ -21,7 +21,7 @@ One thing that we glossed over is that a conditional statement actually evaluate
 to a single statement of True or False. In fact, True and False are built in Python 
 objects that you can use any time you want a decision to be made 100% of the time. 
 You can see this equivalence by playing with conditionals in 
-[Runpython Console](http://runpython.com/brythonconsole):
+[Runpython Console](https://runpython.org/brythonconsole):
 
 ```python
 >>> print(1==1)
@@ -32,7 +32,7 @@ False
 
 This may come in handy below!
 
-##Shampoo, Rinse, Repeat
+## Shampoo, Rinse, Repeat
 
 There are two common ways of repeating a piece of Python code over and over again. First up is the 
 ```for``` statement. If you have written programs before using a language like C or Java, you might
