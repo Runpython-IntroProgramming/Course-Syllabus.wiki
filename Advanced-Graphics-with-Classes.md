@@ -287,7 +287,7 @@ Find more information about the Sprite and App classes by examining
 the detailed [ggame documentation](http://brythonserver.github.io/ggame/).
 
 ---
-###Questions
+### Questions
 
 1. Extend the tutorial to use the `'left arrow'` and `'right arrow'` keys
    to rotate the ships left and right.
