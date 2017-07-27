@@ -5,17 +5,14 @@ started:
 ```python
 from ggame import App, RectangleAsset, ImageAsset, Sprite, LineStyle, Color, Frame
 
-SCREEN_WIDTH = 640
-SCREEN_HEIGHT = 480
+myapp = App()
 
 # Background
 black = Color(0, 1)
 noline = LineStyle(0, black)
-bg_asset = RectangleAsset(SCREEN_WIDTH, SCREEN_HEIGHT, noline, black)
+bg_asset = RectangleAsset(myapp.width, myapp.height, noline, black)
 bg = Sprite(bg_asset, (0,0))
 
-
-myapp = App(SCREEN_WIDTH, SCREEN_HEIGHT)
 myapp.run()
 ```
 
@@ -37,23 +34,26 @@ class SpaceGame(App):
     """
     Tutorial4 space game example.
     """
-    def __init__(self, width, height):
-        super().__init__(width, height)
+    def __init__(self):
+        super().__init__()
 ```
 
 Then **cut** the four lines that create the background and **paste** them in below 
-the `super()...` line and indent them to match. Now your code should look like this:
+the `super()...` line and indent them to match. Finally, change the parts that say
+`myapp.width` and `myapp.height` to be `self.width` and `self.height`, respectively.
+Now your new piece of code should look like this:
 
 ```python
 class SpaceGame(App):
     """
     Tutorial4 space game example.
     """
-    def __init__(self, width, height):
-        super().__init__(width, height)
+    def __init__(self):
+        super().__init__()
+        # Background
         black = Color(0, 1)
         noline = LineStyle(0, black)
-        bg_asset = RectangleAsset(width, height, noline, black)
+        bg_asset = RectangleAsset(self.width, self.height, noline, black)
         bg = Sprite(bg_asset, (0,0))
 ```
 
@@ -65,7 +65,7 @@ Things to notice about the change:
 * `class SpaceGame(App):` defines a new *class*, called `SpaceGame`, that 
   *inherits* all of the functionality of the standard `App` class.
 * The next line defines the `__init__` method for the class. In this case
-  it exactly matches the arguments of the `App` class' version of `__init__`.
+  it expects no arguments.
 * The `super().__init__(...` line forces the new SpaceGame class to call
   the standard App class' `__init__` function before beginning its own
   initialization. Always do this if you want your new class to fully 
@@ -76,13 +76,10 @@ Things to notice about the change:
 
 As it stands, your program is broken. To make the new SpaceGame class take
 effect, we have to *instantiate* it instead of instantiating the App class.
-Change the next to last line of the program to read:
+Change the next to last line of the program from `myapp = App()` to 
+`myapp = SpaceGame()`.
 
-```python
-myapp = SpaceGame(SCREEN_WIDTH, SCREEN_HEIGHT)
-```
-
-Try running the program. You should see a black background that is 640x480 pixels.
+Try running the program. You should see a black background.
 
 ## Create a New Sprite Class
 
@@ -94,7 +91,7 @@ class SpaceShip(Sprite):
     Animated space ship
     """
     asset = ImageAsset("images/four_spaceship_by_albertov_with_thrust.png", 
-        Frame(227,0,292-227,125), 4, 'vertical')
+        Frame(227,0,65,125), 4, 'vertical')
 
     def __init__(self, position):
         super().__init__(SpaceShip.asset, position)
@@ -105,17 +102,18 @@ new Sprite *class* does not actually create any sprites. All it does is create
 a *blueprint* for making sprites.
 
 Add a single SpaceShip sprite by adding the following line to the end of
-the SpaceGame `__init__` method:
+the SpaceGame `__init__` method (properly indented, of course):
 
 ```python
-SpaceShip((100,100))
+        SpaceShip((100,100))
 ```
 
-Now run your code. Cool. Try adding a few more SpaceShip instances:
+Now run your code. Cool. Try adding a few more SpaceShip instances at the
+end of your SpaceGame `__init__` method:
 
 ```python
-SpaceShip((150,150))
-SpaceShip((200,50))
+        SpaceShip((150,150))
+        SpaceShip((200,50))
 ```
 It looks like you are building a fleet!
 
@@ -124,7 +122,7 @@ explanation:
 
 ```python
     asset = ImageAsset("images/four_spaceship_by_albertov_with_thrust.png", 
-        Frame(227,0,292-227,125), 4, 'vertical')
+        Frame(227,0,65,125), 4, 'vertical')
 ```
 
 The `asset` variable is created *within the class*, but outside of any methods.
@@ -138,16 +136,17 @@ objects representing the sprites.
 This call to create an `ImageAsset` has more arguments than we used in the 
 previous tutorial. Here's what they are about:
 
-* The `Frame(227,0,292-227,125)` argument specifies a rectangular section *within*
+* The `Frame(227,0,65,125)` argument specifies a rectangular section *within*
   the image file. If you look at the image file in Github you will notice that 
   it actually consists of *sixteen* different spacecraft images, some with rocket
   thrust and some without. The frame arguments refer to the horizontal and vertical
-  location of the upper left hand corner of the sub-image we want, followed
-  by the width and height of it.
+  location of the upper left hand corner of the sub-image we want (227 and 0 pixels), 
+  followed by the width and height of it (65 and 125 pixels). 
 * The `4` argument means that the asset will actually include **four** sub-images
   of the same size as the first, and...
 * The `'vertical'` argument means that those four images are arranged vertically
-  in the image file.
+  in the image file. Go back to the github repository and *look* at this image file
+  to see what I mean by "four images ... arranged vertically."
 
 All of this additional information means that this asset is ready to **animate**!
 It consists of a single spaceship without thrust, and three spaceship images
@@ -158,7 +157,7 @@ sprite itself.
 ## Animate with Step!
 
 First, let's add some attributes to the SpaceShip class. Add the following lines 
-at the end of the `__init__` method:
+at the end of the SpaceShip class `__init__` method:
 
 ```python
         self.vx = 1
@@ -169,7 +168,7 @@ at the end of the `__init__` method:
 These will set an initial horizontal, vertical and rotational velocity. 
 
 Then, add a `step` method to the SpaceShip class. This should appear
-after the `__init__` method (but leave a space between them):
+after the SpaceShip class `__init__` method (but leave a space between them):
 
 ```python
     def step(self):
@@ -179,8 +178,11 @@ after the `__init__` method (but leave a space between them):
 ```
 
 This will just add the velocities to the sprite's position attributes, 
-`x`, `y`, and `rotation`. These are built-in attributes of the Sprite class
+`x`, `y`, and `rotation`, which are built-in attributes of the Sprite class
 that were automatically *inherited* by the SpaceShip class.
+
+If you are unsure about where to paste these code snippets, check the full
+listing at the end of this page.
 
 Unfortunately, just adding a `step` method to a sprite class does not mean
 that it will be called. So we have to add a `step` method to the application
@@ -193,7 +195,7 @@ class (but leave a space between them):
             ship.step()
 ```
 
-You are **expected** to add a `step` method to your own versions of the 
+You are **expected** to add a `step` method to your own customizations of the 
 standard App class. This `step` method **is** automatically called with 
 every video frame update in the game.
 
@@ -214,7 +216,7 @@ the user presses the space key. So here are the things we have to do:
   on whether the space is down or released.
 
 First, let's add code for managing the *state* of the thrusting,
-and listen for the appropriate keys. Add the following to the 
+and listen for the appropriate keys. Add the following inside the 
 end of the SpaceShip `__init__` method:
 
 ```python
@@ -238,9 +240,10 @@ Add the following immediately after the SpaceShip `step` method:
 These simple functions will keep track of whether the space key is down
 (thrust is 1) or up (thrust is 0).
 
-Finally, add the following to the end of the SpaceShip `step` method:
+Finally, add the following inside the end of the SpaceShip `step` method:
 
 ```python
+        # manage thrust animation
         if self.thrust == 1:
             self.setImage(self.thrustframe)
             self.thrustframe += 1
@@ -305,16 +308,12 @@ by E. Dennison
 """
 from ggame import App, RectangleAsset, ImageAsset, Sprite, LineStyle, Color, Frame
 
-SCREEN_WIDTH = 640
-SCREEN_HEIGHT = 480
-
-
 class SpaceShip(Sprite):
     """
     Animated space ship
     """
     asset = ImageAsset("images/four_spaceship_by_albertov_with_thrust.png", 
-        Frame(227,0,292-227,125), 4, 'vertical')
+        Frame(227,0,65,125), 4, 'vertical')
 
     def __init__(self, position):
         super().__init__(SpaceShip.asset, position)
@@ -331,6 +330,7 @@ class SpaceShip(Sprite):
         self.x += self.vx
         self.y += self.vy
         self.rotation += self.vr
+        # manage thrust animation
         if self.thrust == 1:
             self.setImage(self.thrustframe)
             self.thrustframe += 1
@@ -345,17 +345,17 @@ class SpaceShip(Sprite):
     def thrustOff(self, event):
         self.thrust = 0
 
-        
-        
+
 class SpaceGame(App):
     """
     Tutorial4 space game example.
     """
-    def __init__(self, width, height):
-        super().__init__(width, height)
+    def __init__(self):
+        super().__init__()
+        # Background
         black = Color(0, 1)
         noline = LineStyle(0, black)
-        bg_asset = RectangleAsset(width, height, noline, black)
+        bg_asset = RectangleAsset(self.width, self.height, noline, black)
         bg = Sprite(bg_asset, (0,0))
         SpaceShip((100,100))
         SpaceShip((150,150))
@@ -365,7 +365,7 @@ class SpaceGame(App):
         for ship in self.getSpritesbyClass(SpaceShip):
             ship.step()
 
-
-myapp = SpaceGame(SCREEN_WIDTH, SCREEN_HEIGHT)
+        
+myapp = SpaceGame()
 myapp.run()
 ```
