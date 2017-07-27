@@ -29,7 +29,7 @@ The keys used in the example above were strings. Dictionary keys can not be just
 
 The values stored in a dictionary can be any kind of object in Python. For example, you can store other objects (including dictionaries, if you are that crazy), classes and functions. 
 
-##Arrays in Python
+## Arrays in Python
 
 If you are used to writing programs in another language (such as C/C++ or Java) you may be wondering how to define arrays in Python. In practice, arrays are often used merely as a structure for collecting objects or values of some type (and in many languages, all the items must be the same type). In Python, there are many different types of collections and one of them is usually an appropriate substitute for a typical application of the C/C++/Java array. For example, tuples, lists or dictionaries can be used for many of the situations where an array is used in C/C++/Java.
 
