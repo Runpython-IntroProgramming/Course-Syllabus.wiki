@@ -31,7 +31,7 @@ myapp.run()
 If you test your program now it should open a blank window in your editor tab, but that's 
 about all.
 
-## Fixed Graphics Area
+## Retrieve Graphics Area Size
 
 In the past tutorial and graphics assignments we have used all of the available space
 in the browser for our graphics. For this one, we would like to know how big that space
