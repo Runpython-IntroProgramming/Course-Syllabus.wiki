@@ -12,7 +12,7 @@ Brython 3.2.0 on Netscape 5.0 (X11; CrOS x86_64 7262.52.0) AppleWebKit/537.36
 
 Click to the right of the bottom set of ">>>" brackets. This is where you will do your typing today.
 
-##By the numbers
+## By the numbers
 
 Start by typing some numbers. Press return or enter when you are done with each number. Try typing numbers with and without decimal points. You can even enter complex numbers! Each time you type a number, Python creates an object in the computer's memory that represents the number, then it shows you the value. Once Python has shown you the value, it throws the number away and forgets all about it!
 
