@@ -22,14 +22,10 @@ Later in the course you will plan and execute one or more projects.
 The course will use 100% online tools and resources, including:
 
 * [Github](https://github.com) for storing all your work.
-* [Cloud 9](https://c9.io/) for managing and editing larger projects.
 * [Runpython](http://runpython.org/) for running code and managing and editing smaller projects.
 * [Runpython console](http://runpython.org/brythonconsole) for using Python interactively.
-* [Travis CI](https://travis-ci.org/) for automatically evaluating some assignments.
 
-We will be using a browser-based online version of Python 3.4 called [Brython](http://brython.info/), hosted on [Runpython](http://runpython.org/). For text-based programs that you work on, you can execute your code on a personal computer using Python 3.4, but this is not required.
-
-Our lab computers will have [Python 3.4](https://www.python.org/), [Pygame](http://pygame.org/hifi.html) and [Pycharm](https://www.jetbrains.com/pycharm/) installed, but we have no plans to use them.
+We will be using a browser-based online version of Python 3.7 called [Brython](http://brython.info/), hosted on [Runpython](http://runpython.org/). For text-based programs that you work on, you can execute your code on a personal computer using Python 3.7, but this is not required.
 
 ## Expectations
 
@@ -40,16 +36,17 @@ Our lab computers will have [Python 3.4](https://www.python.org/), [Pygame](http
 
 ## Textbook
 
-There isn't one. I will have a couple of reference books on hand during class, but the best resources tend to be on the Internet. I expect you to use the Internet as a tool for solving problems and learning new techniques. Remember that most of the information you find about Python will be tailored for the 2.x version and either may not work or may not be the best approach for Python 3.x. Beware!
+There isn't one. The best resources tend to be on the Internet and I expect you to use the Internet as a tool for solving problems and learning new techniques. Remember that much of the information you find about Python will be tailored for the 2.x version and either may not work or may not be the best approach for Python 3.x. Beware!
 
 ## X Periods
 
-This class has an X period on Thursday. Please check in at the start of class (or make arrangements with me in advance). I am required to take and submit attendance for the X! The X is available to you for finishing your work, catching up or getting help.
+This class has an X period on Thursday. Please check in at the start of class. I am required to take and submit attendance for the X! The X is available to you for finishing your work, catching up or getting help. We also use the X period for 
+taking tests and test retakes.
 
 ## Academic Honesty
 
 Github is a home for many open source software projects. The work that you create and store on Github will also be open source: it will be visible to all. Likewise, your fellow students' work will be visible to you. Good computer programmers learn from the work of others and I expect you to do the same.
-Any work that you submit for this class must be your own. **If you borrowed an idea or technique from someone else, you must acknowledge it in your own code (in comments). Violations of the [Hanover High School Academic Integrity Policy](https://sites.google.com/a/hanovernorwichschools.org/hhs-handbook/home/section-6/academic-integrity-policy)
+Any work that you submit for this class must be your own. **If you borrowed an idea or technique from someone else, you must acknowledge it in your own code (in comments). Violations of the [Hanover High School Academic Integrity Policy](https://www.hanoverhigh.org/hhshandbook/student-policies/academic-integrity-policy)
  will be reported to the Dean of Students.**
 
 ## Grading Policy
@@ -58,11 +55,11 @@ Students taking this course often walk in the door with a wide range of abilitie
 
 ### Programming Challenges
 
-Your work in this course consists of completing a series of programming challenges (thevolume referred to above). Level I challenges are relatively simple and require anywhere from five minutes to a class period to complete. Level II challenges are difficult and typically require one to five class periods to complete. Level III challenges are very complex and may require several weeks for some students. Programming challenges provide a context for practicing skills, discovering concepts, and developing your confidence as an independent problem solver.
+Your work in this course consists of completing a series of programming challenges (the volume referred to above). Level I challenges are relatively simple and require anywhere from five minutes to a class period to complete. Level II challenges are difficult and typically require one to five class periods to complete. Level III challenges are very complex and may require several weeks for some students. Programming challenges provide a context for practicing skills, discovering concepts, and developing your confidence as an independent problem solver.
 
 ### Formal Assessment
 
-The depth of your learning will be assessed through a series of approximately eight "off line" written tests. Tests may be taken at any time, but your first quarter grade will be based on the assumption that you will take four tests by the end of the quarter. Your semester grade will be based on your performance on all tests from both quarters.
+The depth of your learning will be assessed through a series of approximately eight "offline" written tests. Your semester grade will be based on your performance on all tests from both quarters.
 
 The questions in the tests will be based on review and practice questions that you will find in the programming tutorials for the course.
 Tests may be retaken for full credit for up to three weeks after the original. Tests and retests are usually taken during the X-Period on Thursday.
