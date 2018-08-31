@@ -1,5 +1,4 @@
-Now that you have had some experience working with [the Python console]
-(./Introduction-to-the-Runpython-Console), it is time to create some actual *programs*!
+Now that you have had some experience working with [the Python console](./Introduction-to-the-Runpython-Console), it is time to create some actual *programs*!
 
 So far, using the console, you have typed in a Python command or statement, and immediately seen
 the result of it. If you wanted to perform a multi-step calculation, you could type series of
