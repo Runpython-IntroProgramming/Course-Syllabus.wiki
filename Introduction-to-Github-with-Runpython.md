@@ -207,21 +207,22 @@ Before you continue, you will have to create a free account on Github. Go ahead 
 now if you haven't already. I'll wait for you...
 
 1. Log in to your Github account. Your main page should display a button labeled "New repository".
+If the "New repository" button doesn't appear then you should also see a "+" in the top right corner of the page.
 Ask for help if you don't see this. Press this button. 
 
 2. Give your repository a *name* (keep it short and sweet). "test" might be
 a good name. 
 
-3. **Check** the box that says, "Initialize this repository with a README".
+3. **Check** the box that says, "Initialize this repository with a README". This is important!
 
 4. Press the button that says, "Create repository".
 
-5. If you used "test" as the name of your new repository, you should see a bold line that 
-says, "test/+". Click on the "+" to create a new file.
+5. You should now see your created repository (a collection of files) with one file, README.md, listed there.
+Click the "Create new file" button.
 
 6. In the box that says "Name your file...", type a name for the file. You will be creating
 a Python program, so the name should end in ".py". The name "test.py" might be a good one to
-use.
+start with for your first program.
 
 7. If everything has gone well, you should now be in an editor for the file you created. You
 can enter something short for now, like:
