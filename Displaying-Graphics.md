@@ -92,7 +92,7 @@ Next, there are several lines like this: ```red = Color(0xff0000, 1.0)```
 Each of these creates a ```Color``` object and then assigns it to a name. The code that 
 you find *inside* the parentheses is called arguments to the function. Arguments are
 separated by commas and the number of arguments depends on what the function is. If we 
-look at [the definition of Color](http://brythonserver.github.io/ggame/#ggame.Color), we 
+look at [the definition of Color](https://ggame.readthedocs.io/en/latest/ggameapi.html?highlight=color#color), we 
 see that there is a short example given, and that the two arguments are known as ```color```
 and ```alpha```. The ```color``` argument is a number in hexadecimal (like 0xff0000) that 
 has three parts corresponding to the red, green and blue components of the color. If you 
@@ -112,14 +112,14 @@ rather represents a template for future lines.
 
 Next, we use the predefined colors and line style to create a graphical rectangle
 object: ```rectangle = RectangleAsset(50, 20, thinline, blue)```. Check out the
-[documentation on the RectangleAsset](http://brythonserver.github.io/ggame/#ggame.RectangleAsset).
+[documentation on the RectangleAsset](https://ggame.readthedocs.io/en/latest/ggameapi.html?highlight=color#rectangleasset).
 
 The arguments to the ```RectangleAsset``` are ```width```, ```height```, ```line``` and ```fill```.
 In our case, we used the line style and color that we already created, and typed in numbers
 for ```width``` (50 pixels) and ```height``` (20 pixels).
 
 Like the line style before it, creating a RectangleAsset alone does not produce graphics on the 
-screen. In order to do that, we have to create a [Sprite](http://brythonserver.github.io/ggame/#ggame.Sprite).
+screen. In order to do that, we have to create a [Sprite](https://ggame.readthedocs.io/en/latest/ggameapi.html?highlight=color#module-ggame.sprite).
 
 ### Sprite
 
@@ -136,7 +136,7 @@ Try adding the following line to see this:
 
 Notice that the position of the new rectangle is given as a **pair** of numbers *in parentheses*.
 
-Don't forget to check out the [documentation on ```Sprite```](http://brythonserver.github.io/ggame/#ggame.Sprite)
+Don't forget to check out the [documentation on ```Sprite```](https://ggame.readthedocs.io/en/latest/ggameapi.html?highlight=color#module-ggame.sprite)
 
 ### Screen Coordinates
 
@@ -151,7 +151,7 @@ television technology. Get used to it!
 
 ## More!
 
-Visit the [```ggame``` documentation](http://brythonserver.github.io/ggame/) to see all of the
+Visit the [```ggame``` documentation](https://ggame.readthedocs.io/en/latest/ggameapi.html#module-ggame.asset) to see all of the
 asset types supported by ```ggame```.
 
 ---
