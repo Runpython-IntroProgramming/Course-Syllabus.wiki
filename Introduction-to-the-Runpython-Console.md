@@ -5,9 +5,8 @@ To open the console, visit the [runpython console](https://runpython.org/brython
 There will be a (relatively) short pause while the Python system loads, then:
 
 ```python
-Brython 3.2.0 on Netscape 5.0 (X11; CrOS x86_64 7262.52.0) AppleWebKit/537.36 
-(KHTML, like Gecko) Chrome/45.0.2454.86 Safari/537.36
->>> 
+Brython 3.7.4 on Netscape 5.0 (X11; CrOS x86_64 12607.58.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.86 Safari/537.36
+>>>
 ```
 
 Click to the right of the bottom set of ">>>" brackets. This is where you will do your typing today.
