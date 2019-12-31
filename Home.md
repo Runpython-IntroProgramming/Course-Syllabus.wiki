@@ -26,12 +26,11 @@ The courses uses a browser-based online version of Python 3.7 called [Brython](h
 ## Tutorials and Assignments
 
 Following is a list of online tutorials and coding challenges for the 
-course. Coding challenges are categorized as LEVEL I, LEVEL II, or LEVEL III, according to their
-difficulty level and time required to complete. 
-
-* LEVEL I challenges are intended to be completed in a few minutes to an hour or so.
-* Level II challenges may require several hours or days to master.
-* Level III challenges are more open-ended and may take several weeks to fully complete.
+course. Coding challenges are categorized as LEVEL I, LEVEL II, or LEVEL III, 
+according to their difficulty level and time required to complete. LEVEL I challenges 
+are intended to be completed in a few minutes to an hour or so. LEVEL II challenges may 
+require several hours or days to master. LEVEL III challenges are more open-ended and 
+may take several weeks to fully complete.
 
 * *Tutorial*: [Introduction to the Runpython Console](./Introduction-to-the-Runpython-Console).
 * *Tutorial*: [Introduction to Github and Runpython](./Introduction-to-Github-with-Runpython).
