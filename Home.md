@@ -1,6 +1,14 @@
 # Runpython Introduction to Programming with Python
 
-Runpython Introduction to Programming with Python is a (typically) one-semester course that will introduce the basic techniques of computer programming using the Python programming language. Python is a modern, interpreted language that is relatively easy to learn, while possessing an astonishing depth and flexibility that make it suitable for sophisticated applications in business, arts, entertainment, science and engineering.
+Runpython Introduction to Programming with Python is a (typically) one-semester course that will introduce the basic techniques of computer programming using the Python programming language. 
+
+## Philosophy
+
+This course is intended for absolute beginners and takes an immersive approach to instruction. Just like you might learn a new language by immersing yourself in conversation, this course begins by immersing you in coding. It does not attempt to teach every aspect of the language; there are plenty of books and Internet resources to help you with that. The goal of the course is to build confidence in using Python to solve challenging problems. 
+
+## Overview
+
+Python is a modern, interpreted language that is relatively easy to learn, while possessing an astonishing depth and flexibility that make it suitable for sophisticated applications in business, arts, entertainment, science and engineering.
 In the first few weeks of this class you will learn the tools and basic skills needed to write simple programs in Python. Each week will develop several new skills or techniques that may be required to complete one or more programming challenges. Some of the topics you will learn about during this period include:
 
 * Interactive mode: expressions, types, variables, collections, dir(), help()
@@ -23,7 +31,7 @@ The course will use 100% online tools and resources, including:
 
 The courses uses a browser-based online version of Python 3.7 called [Brython](http://brython.info/), hosted on [Runpython](http://runpython.org/). For text-based programs that you work on, you can execute your code on a personal computer using Python 3.7, but this is not required.
 
-## Tutorials and Assignments
+## Tutorials and Challenges
 
 Following is a list of online tutorials and coding challenges for the 
 course. Coding challenges are categorized as LEVEL I, LEVEL II, or LEVEL III, 
