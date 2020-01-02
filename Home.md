@@ -40,6 +40,8 @@ are intended to be completed in a few minutes to an hour or so. LEVEL II challen
 require several hours or days to master. LEVEL III challenges are more open-ended and 
 may take several weeks to fully complete.
 
+**BOOKMARK** this page and begin with the first Tutorial below. Return here and continue, step by step, through all of the tutorials and challenges. _Have fun!_
+
 * *Tutorial*: [Introduction to the Runpython Console](./Introduction-to-the-Runpython-Console).
 * *Tutorial*: [Introduction to Github and Runpython](./Introduction-to-Github-with-Runpython).
 * *LEVEL I*: [Hello, world](https://github.com/Runpython-IntroProgramming/Hello-world)
