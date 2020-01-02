@@ -220,9 +220,9 @@ it will assume they mark the *end* of the string.
 Strings can be assigned to variables just like numbers can:
 
 ```python
->>> myname = "Mr. Dennison"
+>>> myname = "Monty"
 >>> myname
-'Mr. Dennison'
+'Monty'
 ```
 
 You can even do some limited "math" operations on them:
@@ -232,7 +232,7 @@ You can even do some limited "math" operations on them:
 >>> verb = " likes"
 >>> object = " programming!"
 >>> myname + verb + object
-'Mr. Dennison likes programming!'
+'Monty likes programming!'
 ```
 
 ## Converting Strings and Numbers
@@ -241,7 +241,7 @@ If you try doing math with combinations of strings and numbers, hilarity ensues:
 
 ```python
 >>> myname
-'Mr. Dennison'
+'Monty'
 >>> a
 1
 >>> myname + 1
@@ -255,7 +255,7 @@ string and try again:
 
 ```python
 >>> myname + str(a)
-'Mr. Dennison1'
+'Monty1'
 ```
 
 The bit that says ```str(a)``` means we are *calling a function*. The name of the 
