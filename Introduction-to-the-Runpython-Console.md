@@ -107,7 +107,7 @@ on the left hand side of the ```=``` sign and the object is on the right. Always
 
 
 ---
-### Questions (aka: things that might appear on a test)
+### Questions
 
 1. Would ```3 = val``` be considered valid Python?
 2. Would ```val1 = val2 = 33``` be considered valid Python? (Note: you will
