@@ -199,7 +199,7 @@ Try this out in Runpython. Why doesn't it work? What would you change to fix it?
 
 ## Saving Your Work on Github
 
-You may have noticed that Runpython has a ```LOAD``` button, but no ```SAVE``` button.
+You may have noticed that Runpython has a ```refresh``` button and a ```login``` button.
 How can you save your programs to run later? This is where [Github](https://github.com)
 comes in.
 
