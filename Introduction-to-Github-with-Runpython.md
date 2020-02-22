@@ -36,9 +36,9 @@ on the next line. In fact, it doesn't do anything at all!
 ## Running Programs
 
 You can enter all the Python commands you want in the left-hand pane, but Python won't even *look*
-at them until you press the ```>``` button at the top of the screen to run the program.
+at them until you press the ```run``` button at the top of the screen to run the program.
 
-Press the ```GO!``` button!
+Press the ```run``` button!
 
 Uh oh.. did nothing happen *again*?
 
